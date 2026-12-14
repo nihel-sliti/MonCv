@@ -1,8 +1,8 @@
 # Révision DP-600
 
-Cinquante-cinq questions d'entraînement à l'examen **DP-600 (Microsoft Fabric Analytics Engineer)**, réparties en quatre tests par domaine, avec correction détaillée de chaque option. Bilingue français / anglais.
+Cent quatre-vingt-dix-huit questions d'entraînement à l'examen **DP-600 (Microsoft Fabric Analytics Engineer)**, réparties en quatre tests par domaine, avec correction détaillée de chaque option. Bilingue français / anglais.
 
-- **`index-revise.html`** — les 125 questions, réparties par domaine d'examen
+- **`index-revise.html`** — les 198 questions, réparties par domaine d'examen
 - **`reflexes.html`** — la fiche des formulations d'énoncé et du réflexe à déclencher pour chacune
 
 Deux fichiers statiques, sans dépendance ni build. Les seules ressources externes sont les polices Google Fonts ; la page reste lisible sans elles.
@@ -11,12 +11,12 @@ Deux fichiers statiques, sans dépendance ni build. Les seules ressources extern
 
 | Test | Domaine | Questions |
 |---|---|---|
-| 1 | Planifier, implémenter et gérer une solution | 10 |
-| 2 | Préparer et servir les données | 26 |
-| 3 | Implémenter et gérer des modèles sémantiques | 12 |
-| 4 | Explorer et analyser les données | 7 |
+| 1 | Planifier, implémenter et gérer une solution | 50 |
+| 2 | Préparer et servir les données | 91 |
+| 3 | Implémenter et gérer des modèles sémantiques | 38 |
+| 4 | Explorer et analyser les données | 19 |
 
-Onze questions s'appuient sur les études de cas Contoso et Litware, repliées en haut des tests concernés. Sept questions portent la mention **contestée** : leur corrigé diverge selon les sources, et les deux raisonnements sont exposés.
+Dix-neuf questions s'appuient sur les études de cas Contoso et Litware, repliées en haut des tests concernés et regroupées dans la vue « Études de cas ». Vingt-deux questions portent la mention **contestée** : leur corrigé diverge selon les sources, et les deux raisonnements sont exposés.
 
 ## Fonctionnement
 
