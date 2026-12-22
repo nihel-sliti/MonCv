@@ -358,6 +358,27 @@ footer.end,footer{position:relative}
   .cv-link{font-size:9px;padding:3px 6px}
 }
 
+
+/* ── Barre des domaines : tout visible, sans défilement horizontal ── */
+.tabs{flex-wrap:wrap;overflow:visible;padding-right:0;row-gap:6px}
+@media (max-width:600px){
+  .tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+  .tab{justify-content:center;gap:5px;padding:7px 4px}
+  .tab .tl{display:none}
+}
+
+/* ── Grand écran : la question à gauche, la correction à droite ── */
+@media (min-width:1100px){
+  .wrap{max-width:1240px}
+  .q{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+  .q-main{grid-column:1;grid-row:1;min-width:0}
+  .q > .explain{grid-column:2;grid-row:1;border-top:none;border-left:1px solid var(--line-soft);min-width:0}
+  .q:has(> .explain[hidden])::after{content:attr(data-ph);grid-column:2;grid-row:1;
+    display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;
+    border-left:1px dashed var(--line);background:var(--surface-2);color:var(--muted);
+    font-family:var(--f-mono);font-size:11.5px;letter-spacing:.06em}
+  details.case{max-width:none}
+}
 /* ── Chronomètre de test ── */
 .chrono{position:fixed;z-index:30;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:220px;
   padding:12px 14px 13px;border:1px solid var(--line);border-radius:12px;
@@ -377,7 +398,7 @@ footer.end,footer{position:relative}
 .chrono-b button:hover{border-color:var(--accent);background:var(--accent-soft)}
 .chrono-b button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .chrono-b .go{flex:1.4}
-@media (min-width:1340px){ .chrono{left:calc(50% + 440px);right:auto;top:150px;bottom:auto} }
+@media (min-width:1800px){ .chrono{left:calc(50% + 650px);right:auto;top:150px;bottom:auto} }
 @media (max-width:520px){
   .chrono{width:auto;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));
     display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:2px 12px;padding:9px 12px}
@@ -9611,7 +9632,8 @@ function renderAll(){
     b.id = "tab-" + x.id;
     b.setAttribute("aria-controls", "panel-" + x.id);
     b.setAttribute("aria-selected", String(x.id === current));
-    b.innerHTML = `<span class="n">${x.n}</span>${L(x.short)}<span class="n">${x.questions.length}q</span>`;
+    b.innerHTML = `<span class="n">${x.n}</span><span class="tl">${L(x.short)}</span><span class="n">${x.questions.length}q</span>`;
+    b.title = L(x.short);
     b.addEventListener("click", () => selectTab(x.id));
     tabsEl.appendChild(b);
 
@@ -9717,7 +9739,9 @@ function buildQ(q, idx, x, prefix){
     : (q.tag ? `<span class="chip case">${q.tag === "contoso" ? "Contoso" : "Litware"}</span>` : ``);
   const hotChip = q.contested ? `<span class="chip hot">${LANG === "fr" ? "Contestée" : "Disputed"}</span>` : ``;
 
+  el.dataset.ph = LANG === "fr" ? "La correction s'affiche ici après « Vérifier »" : "The explanation appears here after “Check”";
   el.innerHTML = `
+    <div class="q-main">
     <div class="q-head">
       <span class="qnum">Q${idx}</span>
       <span class="chip">${L(q.type)}</span>
@@ -9729,6 +9753,7 @@ function buildQ(q, idx, x, prefix){
     <div class="q-foot">
       <button class="check" type="button">${t().check}</button>
       <span class="verdict-line" hidden></span>
+    </div>
     </div>
     <div class="explain" hidden>
       <h5>${t().correction}</h5>
