@@ -9,7 +9,8 @@ Je suis ingénieure data à Nantes. Je conçois, automatise et optimise des pipe
 - **`index.html`** — le CV : compétences, expériences (Orange, Orange Innovation, TEK-UP, GoMyCode, ISS-4U, IRESA), formation, certifications (PCAP, AI-900, DP-600 en préparation), projets, récompenses et bénévolat.
 - **`CV-Nihel-Sliti.pdf`** — le même CV en PDF, téléchargeable depuis la page.
 - **`index-revise.html`** et **`reflexes.html`** — mes fiches de révision pour la certification DP-600 (détail plus bas).
-- **`nihel.jpg`**, **`pcap-badge.png`**, **`Azure-badge.png`** — la photo et les badges affichés sur le CV.
+- **`nihel.jpeg`**, **`pcap-badge.png`**, **`Azure-badge.png`** — la photo et les badges affichés sur le CV.
+- **`img/dp600/`** — les schémas récapitulatifs affichés dans certaines corrections.
 
 Le bouton **FR / EN** bascule tout le contenu d'une langue à l'autre. Le choix de langue et de thème (clair ou sombre) reste en mémoire dans le `localStorage` du navigateur : rien n'est envoyé nulle part, et rien ne suit d'un appareil à l'autre.
 
@@ -21,12 +22,13 @@ Je prépare la certification **DP-600 (Microsoft Fabric Analytics Engineer)**. `
 
 | Test | Domaine | Questions |
 |---|---|---|
-| 1 | Planifier, implémenter et gérer une solution | 50 |
-| 2 | Préparer et servir les données | 91 |
-| 3 | Implémenter et gérer des modèles sémantiques | 38 |
+| 1 | Planifier, implémenter et gérer une solution | 44 |
+| 2 | Préparer et servir les données | 82 |
+| 3 | Implémenter et gérer des modèles sémantiques | 34 |
 | 4 | Explorer et analyser les données | 19 |
+| ★ | Études de cas Contoso et Litware | 19 |
 
-Dix-neuf questions s'appuient sur les études de cas Contoso et Litware : elles sont repliées en haut des tests concernés et regroupées dans la vue « Études de cas ». Vingt-deux portent la mention **contestée**, parce que leur corrigé diverge selon les sources ; les deux raisonnements sont alors exposés.
+Les dix-neuf questions qui s'appuient sur les études de cas Contoso et Litware ont leur propre onglet, avec le dossier complet ; les tests par domaine n'en contiennent aucune. Chaque test a un chronomètre, affiché à côté des questions, qui démarre à la première réponse. Vingt-deux questions portent la mention **contestée**, parce que leur corrigé diverge selon les sources ; les deux raisonnements sont alors exposés.
 
 `reflexes.html` liste les formulations d'énoncé qui reviennent à l'examen et le réflexe à avoir face à chacune.
 

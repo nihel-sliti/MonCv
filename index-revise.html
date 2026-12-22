@@ -357,6 +357,43 @@ footer.end,footer{position:relative}
 @media (max-width:580px){
   .cv-link{font-size:9px;padding:3px 6px}
 }
+
+/* ── Chronomètre de test ── */
+.chrono{position:fixed;z-index:30;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:220px;
+  padding:12px 14px 13px;border:1px solid var(--line);border-radius:12px;
+  background:color-mix(in srgb, var(--surface) 94%, transparent);backdrop-filter:blur(10px);
+  box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.chrono-k{font-family:var(--f-mono);font-size:10.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--ochre);margin:0}
+.chrono-t{font-family:var(--f-mono);font-size:30px;font-weight:600;line-height:1.15;margin:4px 0 2px;
+  color:var(--muted);font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.chrono.run .chrono-t{color:var(--accent-ink)}
+.chrono-s{font-family:var(--f-mono);font-size:11.5px;line-height:1.45;color:var(--muted);margin:0 0 10px}
+.chrono-s b{color:var(--ink);font-weight:600}
+.chrono-b{display:flex;gap:6px}
+.chrono-b button{flex:1;font-family:var(--f-body);font-size:13px;font-weight:600;cursor:pointer;
+  border:1px solid var(--line);background:var(--surface-2);color:var(--ink);padding:6px 8px;border-radius:7px;
+  white-space:nowrap;transition:border-color .15s, background .15s}
+.chrono-b button:hover{border-color:var(--accent);background:var(--accent-soft)}
+.chrono-b button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.chrono-b .go{flex:1.4}
+@media (min-width:1340px){ .chrono{left:calc(50% + 440px);right:auto;top:150px;bottom:auto} }
+@media (max-width:520px){
+  .chrono{width:auto;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));
+    display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:2px 12px;padding:9px 12px}
+  .chrono-k{grid-column:1;grid-row:1}
+  .chrono-t{grid-column:1;grid-row:2;font-size:22px;margin:0}
+  .chrono-s{grid-column:2;grid-row:1 / span 2;margin:0}
+  .chrono-b{grid-column:3;grid-row:1 / span 2;flex-direction:column}
+  .panel{padding-bottom:110px}
+}
+
+/* ── Schémas dans les corrections ── */
+.exp-fig{margin:0 0 16px}
+.exp-fig:not(.ok){display:none}
+.exp-fig a{display:block;border:1px solid var(--line-soft);border-radius:10px;overflow:hidden;background:#fff}
+.exp-fig img{display:block;width:100%;height:auto}
+.exp-fig figcaption{font-family:var(--f-mono);font-size:11px;letter-spacing:.04em;color:var(--muted);margin-top:6px}
 </style>
 </head>
 <body>
@@ -404,7 +441,7 @@ footer.end,footer{position:relative}
 const UI = {
   fr:{
     h1:"Révision DP-600",
-    dek:"Cent quatre-vingt-dix-huit questions d'entraînement réparties en quatre tests, un par domaine de l'examen, plus une vue qui les regroupe par étude de cas. Répondez, vérifiez, lisez la correction — chaque distracteur est expliqué, et les questions dont le corrigé fait débat sont signalées comme telles.",
+    dek:"Cent quatre-vingt-dix-huit questions d'entraînement réparties en quatre tests, un par domaine de l'examen, les questions d'étude de cas étant réunies dans un onglet à part, avec leur dossier. Répondez, vérifiez, lisez la correction — chaque distracteur est expliqué, et les questions dont le corrigé fait débat sont signalées comme telles.",
     meta:["<b>198</b> questions","<b>4</b> domaines","<b>19</b> sur étude de cas","<b>22</b> contestées"],
     sidelink:"La fiche de réflexes",
     foot:"<b>Une note sur les corrigés.</b> Les énoncés proviennent de dumps d'examen, dont les corrigés divergent parfois entre eux. Les questions concernées portent la mention « contestée » et exposent les deux raisonnements, avec le mot de l'énoncé sur lequel chacun s'appuie — c'est ce qui permet de trancher selon la formulation exacte vue le jour de l'examen. Vérifiez toujours contre Microsoft Learn.",
@@ -420,7 +457,7 @@ const UI = {
   },
   en:{
     h1:"DP-600 Practice",
-    dek:"One hundred and ninety-eight practice questions across four tests, one per exam domain, plus a view that groups them by case study. Answer, check, read the explanation — every distractor is explained, and questions whose answer key is disputed are flagged as such.",
+    dek:"One hundred and ninety-eight practice questions across four tests, one per exam domain, with the case study questions kept in a separate tab, alongside their dossier. Answer, check, read the explanation — every distractor is explained, and questions whose answer key is disputed are flagged as such.",
     meta:["<b>198</b> questions","<b>4</b> domains","<b>19</b> case study","<b>22</b> disputed"],
     sidelink:"The trigger sheet",
     foot:"<b>A note on answer keys.</b> These stems come from exam dumps, whose answer keys sometimes disagree with one another. The questions concerned are marked \"disputed\" and set out both lines of reasoning, along with the word in the stem each one rests on — that is what lets you decide based on the exact wording you see on exam day. Always verify against Microsoft Learn.",
@@ -9489,8 +9526,8 @@ const CASE_VIEW = {
   weight:{fr:"deux dossiers",en:"two dossiers"},
   title:{fr:"Les questions d'étude de cas",
          en:"The case study questions"},
-  note:{fr:"Les mêmes questions que dans les tests par domaine, mais regroupées par dossier — c'est ainsi qu'elles tombent le jour de l'examen : un dossier, puis une série de questions qui s'appuient toutes dessus. Votre progression est partagée entre les deux vues.",
-        en:"The same questions as in the per-domain tests, but grouped by dossier — which is how they appear on exam day: one dossier, then a run of questions all resting on it. Your progress is shared between the two views."},
+  note:{fr:"Les questions qui s'appuient sur un dossier sont réunies ici, à part des tests par domaine — c'est ainsi qu'elles tombent le jour de l'examen : un dossier, puis une série de questions qui s'appuient toutes dessus. Le badge « Test n » indique le domaine de chaque question.",
+        en:"Questions that rest on a dossier are gathered here, apart from the per-domain tests — which is how they appear on exam day: one dossier, then a run of questions all resting on it. The “Test n” badge shows each question's domain."},
   groups:[
     {tag:"contoso",
      name:{fr:"Contoso, Ltd.",en:"Contoso, Ltd."},
@@ -9519,6 +9556,33 @@ function st(qid){ if(!state[qid]) state[qid] = {sel:[], fields:{}, done:false}; 
 
 const allQ = {};
 TESTS.forEach(x => x.questions.forEach(q => { allQ[q.id] = q; }));
+
+/* Les tests par domaine ne gardent que les questions hors étude de cas :
+   les questions Contoso / Litware vivent uniquement dans l'onglet « Études de cas ». */
+/* Schémas des corrections du test 1 : fichiers qN.webp (et qN-1.webp, qN-2.webp…) à la racine du dépôt,
+   N étant le numéro de la question dans le test 1 complet (50 questions, études de cas comprises). */
+const FIG_NUM = {};
+TESTS[0].questions.forEach((q, i) => { FIG_NUM[q.id] = i + 1; });
+const FIG_ALIAS = { 17: 7 };   // le schéma des formats de fichiers (q7) sert aussi à la question 17
+function figs(q){
+  let n = FIG_NUM[q.id]; if (!n) return "";
+  if (FIG_ALIAS[n]) n = FIG_ALIAS[n];
+  return `<div class="exp-figs" data-fig="${n}"></div>`;
+}
+// Les images ne sont demandées qu'à l'affichage de la correction ; un fichier absent ne laisse aucune trace.
+function inflateFigs(el){
+  el.querySelectorAll(".exp-figs[data-fig]").forEach(box => {
+    if (box.dataset.done) return; box.dataset.done = "1";
+    const n = box.dataset.fig;
+    const cap = LANG === "fr" ? "Schéma récapitulatif — cliquez pour agrandir" : "Summary diagram (in French) — click to enlarge";
+    box.innerHTML = ["", "-1", "-2", "-3"].map(sfx => {
+      const f = `q${n}${sfx}.webp`;
+      return `<figure class="exp-fig"><a href="${f}" target="_blank" rel="noopener"><img src="${f}" alt="" onload="this.closest('figure').classList.add('ok')" onerror="this.closest('figure').remove()"></a><figcaption>${cap}</figcaption></figure>`;
+    }).join("");
+  });
+}
+
+TESTS.forEach(x => { x.questions = x.questions.filter(q => !q.tag); x.cases = []; });
 
 const tabsEl = document.getElementById("tabs");
 const panelsEl = document.getElementById("panels");
@@ -9669,7 +9733,7 @@ function buildQ(q, idx, x, prefix){
     <div class="explain" hidden>
       <h5>${t().correction}</h5>
       <p class="sol"></p>
-      <div class="exp-body">${L(q.explain)}</div>
+      <div class="exp-body">${figs(q)}${L(q.explain)}</div>
     </div>`;
 
   if (q.kind === "fields"){
@@ -9807,10 +9871,102 @@ document.querySelectorAll(".langsw button").forEach(b => b.addEventListener("cli
   renderAll();
 }));
 
+
+/* ════ Chronomètre : un par test, à côté des questions ════ */
+const TKEY = "dp600-timer-v1";
+let timers = {};
+try { timers = JSON.parse(localStorage.getItem(TKEY) || "{}") || {}; } catch(e){ timers = {}; }
+Object.values(timers).forEach(x => { if (x && x.start) x.start = null; });   // une session interrompue ne compte pas
+function tsave(){ try { localStorage.setItem(TKEY, JSON.stringify(timers)); } catch(e){} }
+function tm(id){ if (!timers[id]) timers[id] = {acc:0, start:null}; return timers[id]; }
+function tElapsed(id){ const x = tm(id); return x.acc + (x.start ? Date.now() - x.start : 0); }
+function tStart(id){ const x = tm(id); if (!x.start){ x.start = Date.now(); tsave(); } tRender(); }
+function tPause(id){ const x = tm(id); if (x.start){ x.acc += Date.now() - x.start; x.start = null; tsave(); } tRender(); }
+function tReset(id){ timers[id] = {acc:0, start:null}; tsave(); tRender(); }
+function tClock(ms){
+  const s = Math.floor(ms / 1000), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60;
+  const p = n => String(n).padStart(2, "0");
+  return (h ? h + ":" + p(m) : p(m)) + ":" + p(sec);
+}
+function tPer(ms){
+  const s = Math.round(ms / 1000), m = Math.floor(s / 60), sec = s % 60;
+  return m ? `${m} min ${String(sec).padStart(2, "0")} s` : `${sec} s`;
+}
+
+const chrono = document.createElement("aside");
+chrono.className = "chrono"; chrono.id = "chrono";
+chrono.innerHTML = `
+  <p class="chrono-k" id="chronoK"></p>
+  <p class="chrono-t" id="chronoT" role="timer" aria-live="off">00:00</p>
+  <p class="chrono-s" id="chronoS"></p>
+  <div class="chrono-b">
+    <button type="button" class="go" id="chronoGo"></button>
+    <button type="button" id="chronoRs"></button>
+  </div>`;
+document.body.appendChild(chrono);
+
+function tRender(){
+  const x = VIEWS.find(z => z.id === current); if (!x) return;
+  const fr = LANG === "fr", run = !!tm(current).start, ms = tElapsed(current);
+  const done = x.questions.filter(q => st(q.id).done).length, total = x.questions.length;
+  chrono.classList.toggle("run", run);
+  chrono.setAttribute("aria-label", fr ? "Chronomètre du test" : "Test timer");
+  document.getElementById("chronoK").textContent =
+    (fr ? "Chrono · " : "Timer · ") + (x.isCases ? L(x.short) : `Test ${x.n}`);
+  document.getElementById("chronoT").textContent = tClock(ms);
+  document.getElementById("chronoS").innerHTML =
+    `<b>${done}/${total}</b> ${fr ? "vérifiées" : "checked"}` +
+    (done ? `<br>${tPer(ms / done)} ${fr ? "par question" : "per question"}` : "");
+  document.getElementById("chronoGo").textContent =
+    run ? (fr ? "Pause" : "Pause") : (ms ? (fr ? "Reprendre" : "Resume") : (fr ? "Démarrer" : "Start"));
+  document.getElementById("chronoRs").textContent = fr ? "Remettre à 0" : "Reset";
+}
+
+document.getElementById("chronoGo").addEventListener("click", () =>
+  tm(current).start ? tPause(current) : tStart(current));
+document.getElementById("chronoRs").addEventListener("click", () => tReset(current));
+
+// Démarrage automatique à la première réponse d'un test
+document.addEventListener("change", e => {
+  if (!e.target.closest("#panels")) return;
+  if (!tm(current).start && tElapsed(current) === 0) tStart(current);
+});
+
+// Changer d'onglet met en pause le chrono du test qu'on quitte
+const _selectTab = selectTab;
+selectTab = function(id){
+  if (id !== current) tPause(current);
+  _selectTab(id);
+  tRender();
+};
+
+// Score mis à jour : rafraîchir le chrono, et l'arrêter quand tout le test est vérifié
+const _grade = grade;
+grade = function(qid, a){ _grade(qid, a); instances(qid).forEach(inflateFigs); };
+
+const _updateScore = updateScore;
+updateScore = function(tid){
+  _updateScore(tid);
+  if (tid !== current) return;
+  const x = VIEWS.find(z => z.id === tid);
+  if (x && x.questions.length && x.questions.every(q => st(q.id).done)) tPause(tid);
+  else tRender();
+};
+
+// Le bouton « Réinitialiser » d'un test remet aussi son chrono à zéro
+document.addEventListener("click", e => {
+  const rs = e.target.closest("[data-reset]");
+  if (rs) tReset(rs.dataset.reset);
+});
+
+window.addEventListener("pagehide", () => tPause(current));
+setInterval(() => { if (tm(current).start) tRender(); }, 1000);
+
 const h = location.hash.slice(1);
 if (VIEWS.some(x => x.id === h)) current = h;
 renderChrome();
 renderAll();
+tRender();
 </script>
 
 <script>
