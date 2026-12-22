@@ -9586,20 +9586,23 @@ const FIG_NUM = {};
 TESTS[0].questions.forEach((q, i) => { FIG_NUM[q.id] = i + 1; });
 const FIG_ALIAS = { 17: 7 };   // le schéma des formats de fichiers (q7) sert aussi à la question 17
 function figs(q){
-  let n = FIG_NUM[q.id]; if (!n) return "";
-  if (FIG_ALIAS[n]) n = FIG_ALIAS[n];
-  return `<div class="exp-figs" data-fig="${n}"></div>`;
+  // Noms cherchés : l'ancien numéro du test 1 (q5.webp…) et l'identifiant de la question (q204.webp…)
+  const bases = [];
+  let n = FIG_NUM[q.id];
+  if (n){ if (FIG_ALIAS[n]) n = FIG_ALIAS[n]; bases.push("q" + n); }
+  bases.push(FIG_SAME[q.id] || q.id);
+  return `<div class="exp-figs" data-fig="${bases.join(" ")}"></div>`;
 }
+const FIG_SAME = { q217: "q216" };   // les deux variantes du raccourci S3 partagent le même schéma
 // Les images ne sont demandées qu'à l'affichage de la correction ; un fichier absent ne laisse aucune trace.
 function inflateFigs(el){
   el.querySelectorAll(".exp-figs[data-fig]").forEach(box => {
     if (box.dataset.done) return; box.dataset.done = "1";
-    const n = box.dataset.fig;
     const cap = LANG === "fr" ? "Schéma récapitulatif — cliquez pour agrandir" : "Summary diagram (in French) — click to enlarge";
-    box.innerHTML = ["", "-1", "-2", "-3"].map(sfx => {
-      const f = `q${n}${sfx}.webp`;
+    box.innerHTML = box.dataset.fig.split(" ").flatMap(base => ["", "-1"].map(sfx => {
+      const f = `${base}${sfx}.webp`;
       return `<figure class="exp-fig"><a href="${f}" target="_blank" rel="noopener"><img src="${f}" alt="" onload="this.closest('figure').classList.add('ok')" onerror="this.closest('figure').remove()"></a><figcaption>${cap}</figcaption></figure>`;
-    }).join("");
+    })).join("");
   });
 }
 
