@@ -2272,386 +2272,226 @@
      → Pour mettre à jour : changer DP600_PROGRESS dans le script en bas du fichier (0 à 100)
 ══════════════════════════════════════════ -->
   <div class="page" id="page-dp600">
-    <div class="wrap">
+    <div class="wrap" style="padding-top:2rem">
 
-      <header style="padding:2rem 0 1.5rem;border-bottom:1px solid var(--c-border)">
-        <div class="eyebrow" id="dp600Eyebrow">// microsoft · fabric · certifiée</div>
-        <a href="https://learn.microsoft.com/api/credentials/share/fr-fr/nihelsiliti-0323/4BBD96CC4024609F?sharingId=1C0460FA1BC1FA43" target="_blank" title="Voir le badge Microsoft Learn" class="cert-page-stamp"
-          style="margin-bottom:.8rem;text-decoration:none"><span class="fr">✓ Certifiée · décembre 2026 ↗</span><span
-            class="en">✓ Certified · December 2026 ↗</span></a>
-        <h1>DP-600 — <span class="accent">Fabric</span><br>Analytics Engineer</h1>
-        <p class="subtitle"><span class="fr">Microsoft Certified: Fabric Analytics Engineer Associate</span><span
-            class="en">Microsoft Certified: Fabric Analytics Engineer Associate</span></p>
-        <p class="subtitle" style="margin-top:.3rem"><span class="fr">Parcours Data Engineer · Implémenter des solutions d'analytique avec
-            Microsoft Fabric · Intermédiaire</span><span class="en">Data Engineer path · Implementing analytics
-            solutions using Microsoft Fabric · Intermediate</span></p>
-        <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem">
-          <a href="#dp600Study" class="skill-tag sk-viz" style="text-decoration:none"
-            onclick="event.preventDefault();document.getElementById('dp600Study').scrollIntoView({behavior:'smooth'})">📚
-            Study with me ↓</a>
-          <a href="index-revise.html" target="_blank" class="skill-tag sk-data" style="text-decoration:none">206
-            questions ↗</a>
-          <a href="https://learn.microsoft.com/api/credentials/share/fr-fr/nihelsiliti-0323/4BBD96CC4024609F?sharingId=1C0460FA1BC1FA43" target="_blank" class="skill-tag" style="text-decoration:none;color:var(--c-done);border-color:rgba(16,185,129,.35)">🏅
-            <span class="fr">Voir le badge ↗</span><span class="en">View badge ↗</span></a>
+      <div class="cert-page-hero">
+        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:1.5rem;flex-wrap:wrap">
+          <div>
+            <div class="cert-page-stamp"><span class="fr">✓ Certifiée</span><span class="en">✓ Certified</span></div>
+            <div class="cert-page-code">DP-600 · MICROSOFT FABRIC</div>
+            <div class="cert-page-name">Fabric Analytics<br>Engineer Associate</div>
+            <div class="cert-page-issuer"><span class="fr">Microsoft · Implémenter des solutions d'analytique avec
+                Microsoft Fabric</span><span class="en">Microsoft · Implementing analytics solutions using Microsoft
+                Fabric</span></div>
+            <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem">
+              <a href="#dp600Study" class="skill-tag sk-viz" style="text-decoration:none"
+                onclick="event.preventDefault();document.getElementById('dp600Study').scrollIntoView({behavior:'smooth'})">📚
+                Study with me ↓</a>
+              <a href="index-revise.html" target="_blank" class="skill-tag sk-data" style="text-decoration:none">206
+                questions ↗</a>
+            </div>
+          </div>
+          <a href="https://learn.microsoft.com/api/credentials/share/fr-fr/nihelsiliti-0323/4BBD96CC4024609F?sharingId=1C0460FA1BC1FA43" target="_blank" title="Voir le badge Microsoft Learn"
+            style="display:flex;flex-direction:column;align-items:center;gap:.5rem;text-decoration:none;flex-shrink:0">
+            <img src="dp600-badge.png"
+              onerror="if(!this.dataset.f){this.dataset.f=1;this.src='https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg'}else{this.onerror=null;this.src='https://img.shields.io/badge/Microsoft-DP--600-0078d4?style=for-the-badge&logo=microsoft'}"
+              alt="Badge DP-600 Microsoft Learn"
+              style="width:90px;height:90px;border-radius:50%;border:2px solid rgba(16,185,129,.4);box-shadow:0 0 16px rgba(16,185,129,.2);background:#fff;padding:6px;object-fit:contain;transition:transform .2s,box-shadow .2s"
+              onmouseover="this.style.transform='scale(1.06)';this.style.boxShadow='0 0 24px rgba(16,185,129,.4)'"
+              onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 0 16px rgba(16,185,129,.2)'">
+            <span
+              style="font-family:var(--mono);font-size:.65rem;color:var(--c-done);letter-spacing:1px;text-transform:uppercase"><span
+                class="fr">Voir le badge ↗</span><span class="en">View badge ↗</span></span>
+          </a>
         </div>
-      </header>
-
-      <div class="stats-row">
-        <div class="stat-b"><span class="sval" id="dp600Total">7</span><span class="slbl"><span
-              class="fr">Chapitres</span><span class="en">Chapters</span></span></div>
-        <div class="stat-b"><span class="sval g" id="dp600Done">0</span><span class="slbl"><span
-              class="fr">Terminé</span><span class="en">Done</span></span></div>
-        <div class="stat-b"><span class="sval" id="dp600Active">0</span><span class="slbl"><span class="fr">En
-              cours</span><span class="en">In progress</span></span></div>
-        <div class="stat-b"><span class="sval" id="dp600Pct">0%</span><span class="slbl"><span
-              class="fr">Progression</span><span class="en">Progress</span></span></div>
       </div>
 
-      <div class="sec">
-        <div class="pl-hero">
-          <div class="badge-prog"><span class="pulse"></span><span id="dp600Badge"><span class="fr">Certifiée ✓</span><span
-                class="en">Certified ✓</span></span></div>
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="info-card-lbl"><span class="fr">Organisme</span><span class="en">Provider</span></div>
+          <div class="info-card-val">Microsoft</div>
+        </div>
+        <div class="info-card">
+          <div class="info-card-lbl"><span class="fr">Niveau</span><span class="en">Level</span></div>
+          <div class="info-card-val">Associate</div>
+        </div>
+        <div class="info-card">
+          <div class="info-card-lbl"><span class="fr">Durée examen</span><span class="en">Exam length</span></div>
+          <div class="info-card-val">100 min</div>
+        </div>
+        <div class="info-card">
+          <div class="info-card-lbl"><span class="fr">Obtenue</span><span class="en">Earned</span></div>
+          <div class="info-card-val"><span class="fr">Déc. 2026</span><span class="en">Dec 2026</span></div>
+        </div>
+      </div>
 
-          <div class="prog-section">
-            <div class="prog-top">
-              <span class="prog-label"><span class="fr">Avancement DP-600</span><span class="en">DP-600
-                  progress</span></span>
-              <span class="prog-pct" id="dp600Pct2">0%</span>
-            </div>
-            <div class="prog-outer">
-              <div class="prog-inner" id="dp600ProgInner" style="width:0%"></div>
-              <div class="walker-on-bar" id="dp600Walker" style="left:2%">
-                <svg width="18" height="22" viewBox="0 0 16 20">
-                  <g class="fig-body">
-                    <rect x="5" y="0" width="6" height="5" rx="2" fill="#f59e0b" />
-                    <rect x="5" y="6" width="6" height="6" fill="#f59e0b" opacity=".9" />
-                    <g class="fig-arm-l">
-                      <rect x="2" y="7" width="2" height="4" rx="1" fill="#f59e0b" opacity=".8" />
-                    </g>
-                    <g class="fig-arm-r">
-                      <rect x="12" y="7" width="2" height="4" rx="1" fill="#f59e0b" opacity=".8" />
-                    </g>
-                    <g class="fig-leg-l">
-                      <rect x="5" y="13" width="2" height="5" rx="1" fill="#f59e0b" opacity=".7" />
-                    </g>
-                    <g class="fig-leg-r">
-                      <rect x="9" y="13" width="2" height="5" rx="1" fill="#f59e0b" opacity=".7" />
-                    </g>
-                  </g>
-                </svg>
-              </div>
-            </div>
-            <div
-              style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:.6rem;color:var(--c-muted);margin-top:4px">
-              <span><span class="fr">Départ</span><span
-                  class="en">Start</span></span><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span><span
-                  class="fr">✓ Certif</span><span class="en">✓ Cert</span></span>
-            </div>
+      <div class="sec-lbl"><span class="fr">Syllabus — Domaines couverts</span><span class="en">Syllabus — Domains
+          covered</span></div>
+      <div class="syllabus-block open">
+        <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">01</span><span class="syl-title"><span class="fr">Sécurité et gouvernance</span><span class="en">Security and governance</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
+            class="syl-chevron">▶</span>
+        </div>
+        <div class="syl-body">
+          <div style="font-family:var(--mono);font-size:.62rem;color:var(--c-muted);margin:0 0 .5rem"><span class="fr">Domaine 1 · Maintenir une solution d'analytique · 25–30 %</span><span class="en">Domain 1 · Maintain a data analytics solution · 25–30%</span></div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Contrôles d'accès au niveau de l'espace de travail et des éléments</span><span class="en">Workspace-level and item-level access controls</span></span>
           </div>
-
-          <div class="chapters" id="dp600Chapters">
-
-            <!-- DOMAINE 1 — Maintenir une solution d'analytique (25–30 %) -->
-            <div class="chapter locked" data-chap="1">
-              <div class="chap-header" onclick="toggleChap(this)">
-                <span class="chap-num">01</span>
-                <div style="flex:1">
-                  <div class="chap-title"><span class="fr">Sécurité et gouvernance</span><span class="en">Security and
-                      governance</span></div>
-                  <div style="font-family:var(--mono);font-size:.62rem;color:var(--c-muted);margin-top:3px"><span
-                      class="fr">Domaine 1 · Maintenir une solution d'analytique · 25–30 %</span><span class="en">Domain
-                      1 · Maintain a data analytics solution · 25–30%</span></div>
-                </div>
-                <span class="chap-meta"><span class="fr">4 notions</span><span class="en">4 topics</span></span>
-                <span class="chap-status s-lock"><span class="fr">À venir</span><span class="en">Upcoming</span></span>
-              </div>
-              <div class="chap-body">
-                <div class="module-list">
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Contrôles d'accès au niveau de l'espace de
-                        travail et des éléments</span><span class="en">Workspace-level and item-level access
-                        controls</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Sécurité au niveau des lignes, colonnes, objets
-                        et fichiers (RLS, CLS, OLS)</span><span class="en">Row-, column-, object- and file-level
-                        security (RLS, CLS, OLS)</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Étiquettes de confidentialité (sensitivity
-                        labels)</span><span class="en">Sensitivity labels</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Approbation des éléments
-                        (endorsement)</span><span class="en">Item endorsement</span></span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="chapter locked" data-chap="2">
-              <div class="chap-header" onclick="toggleChap(this)">
-                <span class="chap-num">02</span>
-                <div style="flex:1">
-                  <div class="chap-title"><span class="fr">Cycle de vie du développement analytique</span><span
-                      class="en">Analytics development lifecycle</span></div>
-                  <div style="font-family:var(--mono);font-size:.62rem;color:var(--c-muted);margin-top:3px"><span
-                      class="fr">Domaine 1 · Maintenir une solution d'analytique · 25–30 %</span><span class="en">Domain
-                      1 · Maintain a data analytics solution · 25–30%</span></div>
-                </div>
-                <span class="chap-meta"><span class="fr">6 notions</span><span class="en">6 topics</span></span>
-                <span class="chap-status s-lock"><span class="fr">À venir</span><span class="en">Upcoming</span></span>
-              </div>
-              <div class="chap-body">
-                <div class="module-list">
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Contrôle de version (Git) d'un espace de
-                        travail</span><span class="en">Version control (Git) for a workspace</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Projets Power BI Desktop (.pbip)</span><span
-                        class="en">Power BI Desktop projects (.pbip)</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Pipelines de déploiement</span><span
-                        class="en">Deployment pipelines</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Analyse d'impact des dépendances en aval
-                        (lakehouses, warehouses, dataflows, modèles)</span><span class="en">Impact analysis of
-                        downstream dependencies (lakehouses, warehouses, dataflows, models)</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Déploiement de modèles sémantiques via le point
-                        de terminaison XMLA</span><span class="en">Deploy semantic models through the XMLA
-                        endpoint</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Ressources réutilisables : .pbit, .pbids,
-                        modèles sémantiques partagés</span><span class="en">Reusable assets: .pbit, .pbids, shared
-                        semantic models</span></span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- DOMAINE 2 — Préparer les données (45–50 %) -->
-            <div class="chapter locked" data-chap="3">
-              <div class="chap-header" onclick="toggleChap(this)">
-                <span class="chap-num">03</span>
-                <div style="flex:1">
-                  <div class="chap-title"><span class="fr">Obtenir des données</span><span class="en">Get data</span>
-                  </div>
-                  <div style="font-family:var(--mono);font-size:.62rem;color:var(--c-muted);margin-top:3px"><span
-                      class="fr">Domaine 2 · Préparer les données · 45–50 %</span><span class="en">Domain 2 · Prepare
-                      data · 45–50%</span></div>
-                </div>
-                <span class="chap-meta"><span class="fr">5 notions</span><span class="en">5 topics</span></span>
-                <span class="chap-status s-lock"><span class="fr">À venir</span><span class="en">Upcoming</span></span>
-              </div>
-              <div class="chap-body">
-                <div class="module-list">
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Créer une connexion de données</span><span
-                        class="en">Create a data connection</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Découvrir les données avec le catalogue OneLake
-                        et le Real-Time hub</span><span class="en">Discover data with the OneLake catalog and Real-Time
-                        hub</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Ingérer ou accéder aux données selon le
-                        besoin</span><span class="en">Ingest or access data as needed</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Choisir le bon magasin : lakehouse, warehouse,
-                        eventhouse</span><span class="en">Choose the right store: lakehouse, warehouse,
-                        eventhouse</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Intégration OneLake pour Eventhouse et modèles
-                        sémantiques</span><span class="en">OneLake integration for Eventhouse and semantic
-                        models</span></span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="chapter locked" data-chap="4">
-              <div class="chap-header" onclick="toggleChap(this)">
-                <span class="chap-num">04</span>
-                <div style="flex:1">
-                  <div class="chap-title"><span class="fr">Transformer les données</span><span class="en">Transform
-                      data</span></div>
-                  <div style="font-family:var(--mono);font-size:.62rem;color:var(--c-muted);margin-top:3px"><span
-                      class="fr">Domaine 2 · Préparer les données · 45–50 %</span><span class="en">Domain 2 · Prepare
-                      data · 45–50%</span></div>
-                </div>
-                <span class="chap-meta"><span class="fr">5 notions</span><span class="en">5 topics</span></span>
-                <span class="chap-status s-lock"><span class="fr">À venir</span><span class="en">Upcoming</span></span>
-              </div>
-              <div class="chap-body">
-                <div class="module-list">
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Vues, fonctions et procédures
-                        stockées</span><span class="en">Views, functions and stored procedures</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Schéma en étoile pour un lakehouse ou un
-                        warehouse</span><span class="en">Star schema for a lakehouse or warehouse</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Enrichir, dénormaliser, agréger, fusionner et
-                        joindre</span><span class="en">Enrich, denormalise, aggregate, merge and join</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Doublons, données manquantes et valeurs
-                        nulles</span><span class="en">Duplicates, missing data and null values</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Conversion de types et filtrage</span><span
-                        class="en">Type conversion and filtering</span></span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="chapter locked" data-chap="5">
-              <div class="chap-header" onclick="toggleChap(this)">
-                <span class="chap-num">05</span>
-                <div style="flex:1">
-                  <div class="chap-title"><span class="fr">Interroger et analyser — SQL · KQL · DAX</span><span
-                      class="en">Query and analyse — SQL · KQL · DAX</span></div>
-                  <div style="font-family:var(--mono);font-size:.62rem;color:var(--c-muted);margin-top:3px"><span
-                      class="fr">Domaine 2 · Préparer les données · 45–50 %</span><span class="en">Domain 2 · Prepare
-                      data · 45–50%</span></div>
-                </div>
-                <span class="chap-meta"><span class="fr">4 notions</span><span class="en">4 topics</span></span>
-                <span class="chap-status s-lock"><span class="fr">À venir</span><span class="en">Upcoming</span></span>
-              </div>
-              <div class="chap-body">
-                <div class="module-list">
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Sélectionner, filtrer et agréger avec l'éditeur
-                        de requêtes visuel</span><span class="en">Select, filter and aggregate with the Visual query
-                        editor</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">… avec SQL</span><span class="en">… with
-                        SQL</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">… avec KQL</span><span class="en">… with
-                        KQL</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">… avec DAX</span><span class="en">… with
-                        DAX</span></span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- DOMAINE 3 — Implémenter et gérer des modèles sémantiques (25–30 %) -->
-            <div class="chapter locked" data-chap="6">
-              <div class="chap-header" onclick="toggleChap(this)">
-                <span class="chap-num">06</span>
-                <div style="flex:1">
-                  <div class="chap-title"><span class="fr">Concevoir et construire des modèles sémantiques</span><span
-                      class="en">Design and build semantic models</span></div>
-                  <div style="font-family:var(--mono);font-size:.62rem;color:var(--c-muted);margin-top:3px"><span
-                      class="fr">Domaine 3 · Modèles sémantiques · 25–30 %</span><span class="en">Domain 3 · Semantic
-                      models · 25–30%</span></div>
-                </div>
-                <span class="chap-meta"><span class="fr">6 notions</span><span class="en">6 topics</span></span>
-                <span class="chap-status s-lock"><span class="fr">À venir</span><span class="en">Upcoming</span></span>
-              </div>
-              <div class="chap-body">
-                <div class="module-list">
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Choisir un mode de stockage</span><span
-                        class="en">Choose a storage mode</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Schéma en étoile, tables pont et relations
-                        plusieurs-à-plusieurs</span><span class="en">Star schema, bridge tables and many-to-many
-                        relationships</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">DAX avancé : variables, itérateurs, fonctions de
-                        fenêtre et d'information</span><span class="en">Advanced DAX: variables, iterators, window and
-                        information functions</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Groupes de calcul, chaînes de format dynamiques,
-                        paramètres de champ</span><span class="en">Calculation groups, dynamic format strings, field
-                        parameters</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Format de stockage des grands modèles
-                        sémantiques</span><span class="en">Large semantic model storage format</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Modèles composites</span><span
-                        class="en">Composite models</span></span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="chapter locked" data-chap="7">
-              <div class="chap-header" onclick="toggleChap(this)">
-                <span class="chap-num">07</span>
-                <div style="flex:1">
-                  <div class="chap-title"><span class="fr">Optimiser les modèles à l'échelle de l'entreprise</span><span
-                      class="en">Optimise enterprise-scale semantic models</span></div>
-                  <div style="font-family:var(--mono);font-size:.62rem;color:var(--c-muted);margin-top:3px"><span
-                      class="fr">Domaine 3 · Modèles sémantiques · 25–30 %</span><span class="en">Domain 3 · Semantic
-                      models · 25–30%</span></div>
-                </div>
-                <span class="chap-meta"><span class="fr">5 notions</span><span class="en">5 topics</span></span>
-                <span class="chap-status s-lock"><span class="fr">À venir</span><span class="en">Upcoming</span></span>
-              </div>
-              <div class="chap-body">
-                <div class="module-list">
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Performances des requêtes et des visuels de
-                        rapport</span><span class="en">Query and report visual performance</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Optimisation des performances DAX</span><span
-                        class="en">DAX performance tuning</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Direct Lake : repli (fallback) et comportement
-                        d'actualisation</span><span class="en">Direct Lake: fallback and refresh behaviour</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Direct Lake sur OneLake vs sur le point de
-                        terminaison SQL</span><span class="en">Direct Lake on OneLake vs on the SQL analytics
-                        endpoint</span></span>
-                  </div>
-                  <div class="mod-item">
-                    <div class="mod-check"></div><span><span class="fr">Actualisation incrémentielle</span><span
-                        class="en">Incremental refresh</span></span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Sécurité au niveau des lignes, colonnes, objets et fichiers (RLS, CLS, OLS)</span><span class="en">Row-, column-, object- and file-level security (RLS, CLS, OLS)</span></span>
           </div>
-
-          <div class="git-box" style="margin-top:1.5rem">
-            <span class="git-icon">⎇</span>
-            <div class="git-txt"><strong><span class="fr">Résumés sur GitHub</span><span class="en">Summaries on
-                  GitHub</span></strong> <span class="fr">— publiés au fil des chapitres.</span><span class="en">—
-                published chapter by chapter.</span><br>
-              <a href="https://github.com/nihel-sliti" target="_blank">→ github.com/nihel-sliti ↗</a><br>
-              <a href="https://learn.microsoft.com/fr-fr/credentials/certifications/fabric-analytics-engineer-associate/"
-                target="_blank"><span class="fr">→ Page officielle Microsoft Learn ↗</span><span class="en">→ Official
-                  Microsoft Learn page ↗</span></a>
-            </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Étiquettes de confidentialité (sensitivity labels)</span><span class="en">Sensitivity labels</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Approbation des éléments (endorsement)</span><span class="en">Item endorsement</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="syllabus-block">
+        <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">02</span><span class="syl-title"><span class="fr">Cycle de vie du développement analytique</span><span class="en">Analytics development lifecycle</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
+            class="syl-chevron">▶</span>
+        </div>
+        <div class="syl-body">
+          <div style="font-family:var(--mono);font-size:.62rem;color:var(--c-muted);margin:0 0 .5rem"><span class="fr">Domaine 1 · Maintenir une solution d'analytique · 25–30 %</span><span class="en">Domain 1 · Maintain a data analytics solution · 25–30%</span></div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Contrôle de version (Git) d'un espace de travail</span><span class="en">Version control (Git) for a workspace</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Projets Power BI Desktop (.pbip)</span><span class="en">Power BI Desktop projects (.pbip)</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Pipelines de déploiement</span><span class="en">Deployment pipelines</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Analyse d'impact des dépendances en aval (lakehouses, warehouses, dataflows, modèles)</span><span class="en">Impact analysis of downstream dependencies (lakehouses, warehouses, dataflows, models)</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Déploiement de modèles sémantiques via le point de terminaison XMLA</span><span class="en">Deploy semantic models through the XMLA endpoint</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Ressources réutilisables : .pbit, .pbids, modèles sémantiques partagés</span><span class="en">Reusable assets: .pbit, .pbids, shared semantic models</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="syllabus-block">
+        <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">03</span><span class="syl-title"><span class="fr">Obtenir des données</span><span class="en">Get data</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
+            class="syl-chevron">▶</span>
+        </div>
+        <div class="syl-body">
+          <div style="font-family:var(--mono);font-size:.62rem;color:var(--c-muted);margin:0 0 .5rem"><span class="fr">Domaine 2 · Préparer les données · 45–50 %</span><span class="en">Domain 2 · Prepare data · 45–50%</span></div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Créer une connexion de données</span><span class="en">Create a data connection</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Découvrir les données avec le catalogue OneLake et le Real-Time hub</span><span class="en">Discover data with the OneLake catalog and Real-Time hub</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Ingérer ou accéder aux données selon le besoin</span><span class="en">Ingest or access data as needed</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Choisir le bon magasin : lakehouse, warehouse, eventhouse</span><span class="en">Choose the right store: lakehouse, warehouse, eventhouse</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Intégration OneLake pour Eventhouse et modèles sémantiques</span><span class="en">OneLake integration for Eventhouse and semantic models</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="syllabus-block">
+        <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">04</span><span class="syl-title"><span class="fr">Transformer les données</span><span class="en">Transform data</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
+            class="syl-chevron">▶</span>
+        </div>
+        <div class="syl-body">
+          <div style="font-family:var(--mono);font-size:.62rem;color:var(--c-muted);margin:0 0 .5rem"><span class="fr">Domaine 2 · Préparer les données · 45–50 %</span><span class="en">Domain 2 · Prepare data · 45–50%</span></div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Vues, fonctions et procédures stockées</span><span class="en">Views, functions and stored procedures</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Schéma en étoile pour un lakehouse ou un warehouse</span><span class="en">Star schema for a lakehouse or warehouse</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Enrichir, dénormaliser, agréger, fusionner et joindre</span><span class="en">Enrich, denormalise, aggregate, merge and join</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Doublons, données manquantes et valeurs nulles</span><span class="en">Duplicates, missing data and null values</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Conversion de types et filtrage</span><span class="en">Type conversion and filtering</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="syllabus-block">
+        <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">05</span><span class="syl-title"><span class="fr">Interroger et analyser — SQL · KQL · DAX</span><span class="en">Query and analyse — SQL · KQL · DAX</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
+            class="syl-chevron">▶</span>
+        </div>
+        <div class="syl-body">
+          <div style="font-family:var(--mono);font-size:.62rem;color:var(--c-muted);margin:0 0 .5rem"><span class="fr">Domaine 2 · Préparer les données · 45–50 %</span><span class="en">Domain 2 · Prepare data · 45–50%</span></div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Sélectionner, filtrer et agréger avec l'éditeur de requêtes visuel</span><span class="en">Select, filter and aggregate with the Visual query editor</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">… avec SQL</span><span class="en">… with SQL</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">… avec KQL</span><span class="en">… with KQL</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">… avec DAX</span><span class="en">… with DAX</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="syllabus-block">
+        <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">06</span><span class="syl-title"><span class="fr">Concevoir et construire des modèles sémantiques</span><span class="en">Design and build semantic models</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
+            class="syl-chevron">▶</span>
+        </div>
+        <div class="syl-body">
+          <div style="font-family:var(--mono);font-size:.62rem;color:var(--c-muted);margin:0 0 .5rem"><span class="fr">Domaine 3 · Modèles sémantiques · 25–30 %</span><span class="en">Domain 3 · Semantic models · 25–30%</span></div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Choisir un mode de stockage</span><span class="en">Choose a storage mode</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Schéma en étoile, tables pont et relations plusieurs-à-plusieurs</span><span class="en">Star schema, bridge tables and many-to-many relationships</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">DAX avancé : variables, itérateurs, fonctions de fenêtre et d'information</span><span class="en">Advanced DAX: variables, iterators, window and information functions</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Groupes de calcul, chaînes de format dynamiques, paramètres de champ</span><span class="en">Calculation groups, dynamic format strings, field parameters</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Format de stockage des grands modèles sémantiques</span><span class="en">Large semantic model storage format</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Modèles composites</span><span class="en">Composite models</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="syllabus-block">
+        <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">07</span><span class="syl-title"><span class="fr">Optimiser les modèles à l'échelle de l'entreprise</span><span class="en">Optimise enterprise-scale semantic models</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
+            class="syl-chevron">▶</span>
+        </div>
+        <div class="syl-body">
+          <div style="font-family:var(--mono);font-size:.62rem;color:var(--c-muted);margin:0 0 .5rem"><span class="fr">Domaine 3 · Modèles sémantiques · 25–30 %</span><span class="en">Domain 3 · Semantic models · 25–30%</span></div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Performances des requêtes et des visuels de rapport</span><span class="en">Query and report visual performance</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Optimisation des performances DAX</span><span class="en">DAX performance tuning</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Direct Lake : repli (fallback) et comportement d'actualisation</span><span class="en">Direct Lake: fallback and refresh behaviour</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Direct Lake sur OneLake vs sur le point de terminaison SQL</span><span class="en">Direct Lake on OneLake vs on the SQL analytics endpoint</span></span>
+          </div>
+          <div class="syl-item">
+            <div class="syl-dot"></div><span><span class="fr">Actualisation incrémentielle</span><span class="en">Incremental refresh</span></span>
           </div>
         </div>
       </div>
@@ -2677,9 +2517,9 @@
             <div class="stat-b"><span class="sval">206</span><span class="slbl">Questions</span></div>
             <div class="stat-b"><span class="sval">4</span><span class="slbl"><span class="fr">Tests</span><span
                   class="en">Tests</span></span></div>
-            <div class="stat-b"><span class="sval g">12</span><span class="slbl"><span class="fr">Études de
+            <div class="stat-b"><span class="sval g">19</span><span class="slbl"><span class="fr">Études de
                   cas</span><span class="en">Case studies</span></span></div>
-            <div class="stat-b"><span class="sval">13</span><span class="slbl"><span class="fr">Contestées</span><span
+            <div class="stat-b"><span class="sval">20</span><span class="slbl"><span class="fr">Contestées</span><span
                   class="en">Disputed</span></span></div>
           </div>
 
@@ -2694,7 +2534,7 @@
                 <div class="cv-cert-sub"><span class="fr">Test 1 · gouvernance, sécurité, cycle de vie</span><span
                     class="en">Test 1 · governance, security, lifecycle</span></div>
               </div>
-              <span class="cv-badge prog">34 q</span><span class="cv-arrow">↗</span>
+              <span class="cv-badge prog">47 q</span><span class="cv-arrow">↗</span>
             </a>
             <a class="cv-cert-row study-row" href="index-revise.html#d2" target="_blank">
               <span class="study-num">02</span>
@@ -2705,7 +2545,7 @@
                     transformation</span><span class="en">Test 2 · lakehouse, warehouse, ingestion,
                     transformation</span></div>
               </div>
-              <span class="cv-badge prog">57 q</span><span class="cv-arrow">↗</span>
+              <span class="cv-badge prog">82 q</span><span class="cv-arrow">↗</span>
             </a>
             <a class="cv-cert-row study-row" href="index-revise.html#d3" target="_blank">
               <span class="study-num">03</span>
@@ -2715,7 +2555,7 @@
                 <div class="cv-cert-sub"><span class="fr">Test 3 · modélisation, DAX, Direct Lake,
                     performances</span><span class="en">Test 3 · modelling, DAX, Direct Lake, performance</span></div>
               </div>
-              <span class="cv-badge prog">23 q</span><span class="cv-arrow">↗</span>
+              <span class="cv-badge prog">39 q</span><span class="cv-arrow">↗</span>
             </a>
             <a class="cv-cert-row study-row" href="index-revise.html#d4" target="_blank">
               <span class="study-num">04</span>
@@ -2725,7 +2565,7 @@
                 <div class="cv-cert-sub"><span class="fr">Test 4 · SQL, KQL, requêtes visuelles</span><span
                     class="en">Test 4 · SQL, KQL, visual queries</span></div>
               </div>
-              <span class="cv-badge prog">11 q</span><span class="cv-arrow">↗</span>
+              <span class="cv-badge prog">19 q</span><span class="cv-arrow">↗</span>
             </a>
             <a class="cv-cert-row study-row" href="index-revise.html#cas" target="_blank">
               <span class="study-num">★</span>
@@ -2735,7 +2575,7 @@
                 <div class="cv-cert-sub"><span class="fr">Les questions regroupées par dossier, comme le jour de
                     l'examen</span><span class="en">Questions grouped by dossier, just like on exam day</span></div>
               </div>
-              <span class="cv-badge done">12 q</span><span class="cv-arrow">↗</span>
+              <span class="cv-badge done">19 q</span><span class="cv-arrow">↗</span>
             </a>
           </div>
 
@@ -2756,31 +2596,9 @@
         </div>
       </div>
 
-      <div class="sec">
-        <div class="sec-lbl"><span class="fr">Infos examen</span><span class="en">Exam info</span></div>
-        <div class="info-grid">
-          <div class="info-card">
-            <div class="info-card-lbl"><span class="fr">Organisme</span><span class="en">Provider</span></div>
-            <div class="info-card-val">Microsoft</div>
-          </div>
-          <div class="info-card">
-            <div class="info-card-lbl"><span class="fr">Niveau</span><span class="en">Level</span></div>
-            <div class="info-card-val">Associate</div>
-          </div>
-          <div class="info-card">
-            <div class="info-card-lbl"><span class="fr">Durée examen</span><span class="en">Exam length</span></div>
-            <div class="info-card-val">100 min</div>
-          </div>
-          <div class="info-card">
-            <div class="info-card-lbl"><span class="fr">Score minimum</span><span class="en">Passing score</span></div>
-            <div class="info-card-val">700 / 1000</div>
-          </div>
-        </div>
-      </div>
-
     </div><!-- /wrap -->
     <footer class="wrap"><span>// dp-600 · fabric analytics engineer <span class="ft-acc" id="dp600Foot"><span
-            class="fr">à venir</span><span class="en">upcoming</span></span></span>
+            class="fr">✓ certifiée</span><span class="en">✓ certified</span></span></span>
     </footer>
   </div><!-- /page-dp600 -->
 
@@ -3175,8 +2993,8 @@
 
       set('dp600Pct', pct + '%'); set('dp600Pct2', pct + '%');
       set('dp600Done', done); set('dp600Active', active ? 1 : 0); set('dp600Total', n);
-      document.getElementById('dp600ProgInner').style.width = pct + '%';
-      document.getElementById('dp600Walker').style.left = Math.min(Math.max(pct, 2), 97) + '%';
+      (document.getElementById('dp600ProgInner')||{style:{}}).style.width = pct + '%';
+      (document.getElementById('dp600Walker')||{style:{}}).style.left = Math.min(Math.max(pct, 2), 97) + '%';
       set('dp600Eyebrow', t().dpEyebrow(t().dpState[state]));
       set('dp600Foot', t().dpFoot[state]);
       set('dp600Badge', state === 'cert' ? t().dpBadgeCert : active ? t().chapActive(active) : t().dpBadgeNext);
