@@ -10,7 +10,7 @@ try {
 </script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="198 questions d'entraînement DP-600 en français et en anglais, par domaine et par étude de cas, avec correction détaillée.">
+<meta name="description" content="206 questions d'entraînement DP-600 en français et en anglais, par domaine et par étude de cas, avec correction détaillée.">
 <style>
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -462,8 +462,8 @@ footer.end,footer{position:relative}
 const UI = {
   fr:{
     h1:"Révision DP-600",
-    dek:"Cent quatre-vingt-dix-huit questions d'entraînement réparties en quatre tests, un par domaine de l'examen, les questions d'étude de cas étant réunies dans un onglet à part, avec leur dossier. Répondez, vérifiez, lisez la correction — chaque distracteur est expliqué, et les questions dont le corrigé fait débat sont signalées comme telles.",
-    meta:["<b>198</b> questions","<b>4</b> domaines","<b>19</b> sur étude de cas","<b>22</b> contestées"],
+    dek:"Deux cent six questions d'entraînement réparties en quatre tests, un par domaine de l'examen, les questions d'étude de cas étant réunies dans un onglet à part, avec leur dossier. Répondez, vérifiez, lisez la correction — chaque distracteur est expliqué, et les questions dont le corrigé fait débat sont signalées comme telles.",
+    meta:["<b>206</b> questions","<b>4</b> domaines","<b>19</b> sur étude de cas","<b>20</b> contestées"],
     sidelink:"La fiche de réflexes",
     foot:"<b>Une note sur les corrigés.</b> Les énoncés proviennent de dumps d'examen, dont les corrigés divergent parfois entre eux. Les questions concernées portent la mention « contestée » et exposent les deux raisonnements, avec le mot de l'énoncé sur lequel chacun s'appuie — c'est ce qui permet de trancher selon la formulation exacte vue le jour de l'examen. Vérifiez toujours contre Microsoft Learn.",
     test:"Test", checkAll:"Tout vérifier", reset:"Réinitialiser",
@@ -478,8 +478,8 @@ const UI = {
   },
   en:{
     h1:"DP-600 Practice",
-    dek:"One hundred and ninety-eight practice questions across four tests, one per exam domain, with the case study questions kept in a separate tab, alongside their dossier. Answer, check, read the explanation — every distractor is explained, and questions whose answer key is disputed are flagged as such.",
-    meta:["<b>198</b> questions","<b>4</b> domains","<b>19</b> case study","<b>22</b> disputed"],
+    dek:"Two hundred and six practice questions across four tests, one per exam domain, with the case study questions kept in a separate tab, alongside their dossier. Answer, check, read the explanation — every distractor is explained, and questions whose answer key is disputed are flagged as such.",
+    meta:["<b>206</b> questions","<b>4</b> domains","<b>19</b> case study","<b>20</b> disputed"],
     sidelink:"The trigger sheet",
     foot:"<b>A note on answer keys.</b> These stems come from exam dumps, whose answer keys sometimes disagree with one another. The questions concerned are marked \"disputed\" and set out both lines of reasoning, along with the word in the stem each one rests on — that is what lets you decide based on the exact wording you see on exam day. Always verify against Microsoft Learn.",
     test:"Test", checkAll:"Check all", reset:"Reset",
@@ -2545,7 +2545,7 @@ TO [SalesTeam];</pre>
       en:"<p>\"Individual text files in a folder hierarchy\" is the definition of a <b>Power BI Project (PBIP)</b>: one folder for the report, one for the model, JSON / TMDL files that Git can read and diff.</p><ul><li><b>PBIX</b> — a single binary file, unreadable line by line.</li><li><b>PBIT</b> — a report template without data, binary too.</li><li><b>PBIDS</b> — just a data source connection file.</li></ul>"}
   },
   {
-    id:"q145", kind:"single", contested:true, type:T1,
+    id:"q145", kind:"single", type:T1,
     title:{fr:"Pipeline de déploiement et dossiers",en:"Deployment pipeline and folders"},
     stem:{fr:"<p>Workspace1 contient le pipeline de données <b>Pipeline1</b> et le lakehouse <b>Lakehouse1</b>. Vous effectuez dans l'ordre :</p><ul><li>créer l'espace <b>Workspace2</b> ;</li><li>créer le pipeline de déploiement <b>DeployPipeline1</b> de Workspace1 vers Workspace2 ;</li><li>ajouter un dossier <b>Folder1</b> à Workspace1 ;</li><li>déplacer Lakehouse1 dans Folder1 ;</li><li>exécuter DeployPipeline1.</li></ul><p class=\"ask\">Quelle structure aura Workspace2 à la fin du déploiement ?</p>",
           en:"<p>Workspace1 contains data pipeline <b>Pipeline1</b> and lakehouse <b>Lakehouse1</b>. You perform, in order:</p><ul><li>create workspace <b>Workspace2</b>;</li><li>create deployment pipeline <b>DeployPipeline1</b> from Workspace1 to Workspace2;</li><li>add a folder <b>Folder1</b> to Workspace1;</li><li>move Lakehouse1 into Folder1;</li><li>run DeployPipeline1.</li></ul><p class=\"ask\">What structure will Workspace2 have when DeployPipeline1 completes?</p>"},
@@ -2555,12 +2555,12 @@ TO [SalesTeam];</pre>
       {k:"C", fr:"\\Pipeline1 et \\Folder1\\Lakehouse1", en:"\\Pipeline1 and \\Folder1\\Lakehouse1"},
       {k:"D", fr:"\\Folder1\\Lakehouse1 seulement", en:"\\Folder1\\Lakehouse1 only"}
     ],
-    answer:["C"],
-    explain:{fr:"<p>Les pipelines de déploiement <b>reproduisent l'arborescence des dossiers</b> de l'espace source : un élément déployé arrive dans le même dossier que dans l'étape d'origine, créé au besoin. Pipeline1 est resté à la racine, Lakehouse1 est dans Folder1 — Workspace2 aura donc <code class=\"inl\">\\Pipeline1</code> et <code class=\"inl\">\\Folder1\\Lakehouse1</code>.</p><p class=\"contested\"><b>Note.</b> La vidéo source n'affiche pas de corrigé pour cette question ; la réponse retenue découle du comportement documenté des dossiers dans les pipelines de déploiement.</p>",
-      en:"<p>Deployment pipelines <b>mirror the folder hierarchy</b> of the source workspace: a deployed item lands in the same folder as in the source stage, created if needed. Pipeline1 stayed at the root, Lakehouse1 is in Folder1 — so Workspace2 will have <code class=\"inl\">\\Pipeline1</code> and <code class=\"inl\">\\Folder1\\Lakehouse1</code>.</p><p class=\"contested\"><b>Note.</b> The source video shows no answer key for this question; the answer follows the documented behaviour of folders in deployment pipelines.</p>"}
+    answer:["B"],
+    explain:{fr:"<p>Corrigé de référence : <b>\\Pipeline1 et \\Lakehouse1</b>. Le pipeline DeployPipeline1 a été créé et associé à Workspace2 <b>avant</b> l'ajout de Folder1 : il déploie les éléments eux-mêmes, et ils arrivent à la racine de Workspace2. Le dossier de l'espace source n'est pas recréé dans la cible.</p><ul><li><b>A</b> — Pipeline1 n'a jamais été dans Folder1.</li><li><b>C</b> — suppose que le dossier suit l'élément dans la cible.</li><li><b>D</b> — oublie Pipeline1, qui est déployé aussi.</li></ul>",
+      en:"<p>Reference key: <b>\\Pipeline1 and \\Lakehouse1</b>. DeployPipeline1 was created and paired with Workspace2 <b>before</b> Folder1 was added: it deploys the items themselves, and they land at the root of Workspace2. The source workspace's folder is not recreated in the target.</p><ul><li><b>A</b> — Pipeline1 was never in Folder1.</li><li><b>C</b> — assumes the folder follows the item into the target.</li><li><b>D</b> — forgets Pipeline1, which is deployed too.</li></ul>"}
   },
   {
-    id:"q146", kind:"single", contested:true, type:T1,
+    id:"q146", kind:"single", type:T1,
     title:{fr:"Donner accès à une seule table d'un entrepôt",en:"Granting access to a single warehouse table"},
     stem:{fr:"<p>Workspace1 contient l'entrepôt <b>Warehouse1</b>, le modèle <b>Model1</b> et le rapport <b>Report1</b>. Vous devez permettre à <b>User1</b> d'accéder à <b>une seule table</b> de Warehouse1, selon le principe du moindre privilège.</p><p class=\"ask\">Que devez-vous faire <b>en premier</b> ?</p>",
           en:"<p>Workspace1 contains warehouse <b>Warehouse1</b>, model <b>Model1</b> and report <b>Report1</b>. You need to let <b>User1</b> access <b>a single table</b> in Warehouse1, following the principle of least privilege.</p><p class=\"ask\">What should you do <b>first</b>?</p>"},
@@ -2570,9 +2570,9 @@ TO [SalesTeam];</pre>
       {k:"C", fr:"Partager Warehouse1 avec User1.", en:"Share Warehouse1 with User1."},
       {k:"D", fr:"Attribuer des permissions au niveau objet à User1 dans Warehouse1.", en:"Assign object-level permissions to User1 for Warehouse1."}
     ],
-    answer:["C"],
-    explain:{fr:"<p>Le chemin minimal tient en deux temps : <b>partager Warehouse1</b> sans permission supplémentaire, ce qui donne à User1 la seule permission <i>Read</i> (l'équivalent d'un CONNECT), puis un <code class=\"inl\">GRANT SELECT</code> sur la table voulue. Le mot <b>first</b> désigne le partage : sans lui, User1 ne peut même pas se connecter, et un GRANT sur un utilisateur inconnu de l'entrepôt reste sans effet.</p><ul><li><b>db_datareader</b> — lecture de <b>toutes</b> les tables : trop large.</li><li><b>Viewer sur Workspace1</b> — accès à tous les éléments de l'espace : trop large.</li></ul><p class=\"contested\"><b>Corrigé divergent.</b> La vidéo source donne D (permissions au niveau objet). C'est bien l'étape qui limite à une table, mais elle vient en second : retenez C si l'énoncé insiste sur <i>first</i>.</p>",
-      en:"<p>The minimal path has two steps: <b>share Warehouse1</b> with no additional permission, which gives User1 only <i>Read</i> (the equivalent of CONNECT), then a <code class=\"inl\">GRANT SELECT</code> on the table. The word <b>first</b> points at the share: without it, User1 cannot even connect.</p><ul><li><b>db_datareader</b> — reads <b>every</b> table: too broad.</li><li><b>Viewer on Workspace1</b> — access to every item in the workspace: too broad.</li></ul><p class=\"contested\"><b>Divergent key.</b> The source video gives D (object-level permissions). That is the step that limits access to one table, but it comes second: pick C when the stem stresses <i>first</i>.</p>"}
+    answer:["D"],
+    explain:{fr:"<p>Pour limiter User1 à <b>une seule table</b>, on lui attribue des <b>permissions au niveau objet</b> dans Warehouse1, par exemple <code class=\"inl\">GRANT SELECT ON dbo.Table1 TO [user1@contoso.com]</code>. C'est la seule option qui donne exactement cette table, et rien d'autre.</p><ul><li><b>db_datareader</b> — lecture de <b>toutes</b> les tables : trop large.</li><li><b>Viewer sur Workspace1</b> — accès à tous les éléments de l'espace : trop large.</li><li><b>Partager Warehouse1</b> — selon les cases cochées, donne soit une simple connexion, soit la lecture de toutes les données : ce n'est pas ce qui restreint l'accès à une table.</li></ul>",
+      en:"<p>To limit User1 to <b>a single table</b>, you assign <b>object-level permissions</b> in Warehouse1, for example <code class=\"inl\">GRANT SELECT ON dbo.Table1 TO [user1@contoso.com]</code>. It is the only option that grants exactly that table and nothing else.</p><ul><li><b>db_datareader</b> — reads <b>every</b> table: too broad.</li><li><b>Viewer on Workspace1</b> — access to every item in the workspace: too broad.</li><li><b>Share Warehouse1</b> — depending on the boxes ticked, gives either a bare connection or read access to all data: it is not what restricts access to one table.</li></ul>"}
   },
   {
     id:"q147", kind:"fields", type:TD,
@@ -2583,12 +2583,12 @@ TO [SalesTeam];</pre>
       {label:{fr:"Étape 1",en:"Step 1"}, hint:{fr:"première action",en:"first action"},
        opts:{fr:["Déployer de development vers test", "Déployer de test vers production", "Actualiser Model1 en test", "Actualiser Model1 en development", "Actualiser Model1 en production"],en:["Run Pipeline1 from development to test", "Run Pipeline1 from test to production", "Refresh Model1 in test", "Refresh Model1 in development", "Refresh Model1 in production"]}, ans:0},
       {label:{fr:"Étape 2",en:"Step 2"}, hint:{fr:"deuxième action",en:"second action"},
-       opts:{fr:["Déployer de development vers test", "Déployer de test vers production", "Actualiser Model1 en test", "Actualiser Model1 en development", "Actualiser Model1 en production"],en:["Run Pipeline1 from development to test", "Run Pipeline1 from test to production", "Refresh Model1 in test", "Refresh Model1 in development", "Refresh Model1 in production"]}, ans:1},
+       opts:{fr:["Déployer de development vers test", "Déployer de test vers production", "Actualiser Model1 en test", "Actualiser Model1 en development", "Actualiser Model1 en production"],en:["Run Pipeline1 from development to test", "Run Pipeline1 from test to production", "Refresh Model1 in test", "Refresh Model1 in development", "Refresh Model1 in production"]}, ans:2},
       {label:{fr:"Étape 3",en:"Step 3"}, hint:{fr:"troisième action",en:"third action"},
-       opts:{fr:["Déployer de development vers test", "Déployer de test vers production", "Actualiser Model1 en test", "Actualiser Model1 en development", "Actualiser Model1 en production"],en:["Run Pipeline1 from development to test", "Run Pipeline1 from test to production", "Refresh Model1 in test", "Refresh Model1 in development", "Refresh Model1 in production"]}, ans:4}
+       opts:{fr:["Déployer de development vers test", "Déployer de test vers production", "Actualiser Model1 en test", "Actualiser Model1 en development", "Actualiser Model1 en production"],en:["Run Pipeline1 from development to test", "Run Pipeline1 from test to production", "Refresh Model1 in test", "Refresh Model1 in development", "Refresh Model1 in production"]}, ans:1}
     ],
-    explain:{fr:"<p>Un pipeline ne saute pas d'étape : <b>development → test</b>, puis <b>test → production</b>. Comme un déploiement ne copie que les <b>métadonnées</b> d'un modèle Import, la version de production est vide de nouvelles données tant qu'on ne l'a pas <b>actualisée</b> : le refresh vient en dernier, et seulement en production — actualiser en Development ou en Test n'apporte rien à la production.</p>",
-      en:"<p>A pipeline does not skip stages: <b>development → test</b>, then <b>test → production</b>. Since a deployment only copies an Import model's <b>metadata</b>, the production copy has no fresh data until it is <b>refreshed</b>: the refresh comes last, and only in production — refreshing in Development or Test does nothing for production.</p>"}
+    explain:{fr:"<p>Un pipeline ne saute pas d'étape : on déploie d'abord <b>development → test</b>. On <b>actualise Model1 en test</b> pour vérifier la modification avec des données, puis on déploie <b>test → production</b>.</p><p>Lors de ce dernier déploiement, le modèle de production garde ses données existantes : Report1 reste disponible pendant toute l'opération.</p><ul><li><b>Actualiser en development</b> — n'apporte rien aux étapes suivantes.</li><li><b>Actualiser en production avant de déployer</b> — rafraîchirait l'ancienne version du modèle.</li></ul>",
+      en:"<p>A pipeline does not skip stages: you first deploy <b>development → test</b>. You <b>refresh Model1 in test</b> to check the change against data, then deploy <b>test → production</b>.</p><p>During that last deployment the production model keeps its existing data: Report1 stays available throughout.</p><ul><li><b>Refreshing in development</b> — does nothing for the later stages.</li><li><b>Refreshing in production before deploying</b> — would refresh the old version of the model.</li></ul>"}
   },
   {
     id:"q148", kind:"single", type:T1,
@@ -2635,6 +2635,51 @@ TO [SalesTeam];</pre>
     answer:["C", "D"],
     explain:{fr:"<p>On reste <b>au niveau de l'élément</b> : on <b>partage Lakehouse1</b> (permission d'élément) en cochant <b>Read all Apache Spark</b>, qui ouvre la lecture des tables <i>et</i> des fichiers via OneLake et Spark. Tout rôle d'espace de travail donnerait accès aux autres éléments de Workspace1 : trop large.</p><ul><li><b>Member / Contributor</b> — écriture et gestion, bien au-delà de la lecture.</li><li><b>Viewer</b> — tout l'espace, et la lecture via le SQL endpoint seulement.</li></ul>",
       en:"<p>Stay <b>at item level</b>: <b>share Lakehouse1</b> (item permission) and tick <b>Read all Apache Spark</b>, which opens read access to tables <i>and</i> files through OneLake and Spark. Any workspace role would expose the other items in Workspace1: too broad.</p><ul><li><b>Member / Contributor</b> — write and manage, far beyond reading.</li><li><b>Viewer</b> — the whole workspace, and read only through the SQL endpoint.</li></ul>"}
+  },
+  {
+    id:"q151", kind:"fields", type:TD,
+    title:{fr:"Pipeline de déploiement à quatre étapes (QA)",en:"Four-stage deployment pipeline (QA)"},
+    stem:{fr:"<p>Votre tenant Fabric contient quatre espaces de travail : <b>Development</b>, <b>Test</b>, <b>QA</b> et <b>Production</b>, tous en mode de licence <b>Premium Per User (PPU)</b>. Vous prévoyez d'utiliser un pipeline de déploiement pour le cycle de vie, de Development jusqu'à Production.</p><p class=\"ask\">Quelles <b>trois</b> actions effectuez-vous, dans l'ordre ?</p>",
+          en:"<p>Your Fabric tenant contains four workspaces: <b>Development</b>, <b>Test</b>, <b>QA</b> and <b>Production</b>, all in <b>Premium Per User (PPU)</b> license mode. You plan to use a deployment pipeline to support the lifecycle from Development to Production.</p><p class=\"ask\">Which <b>three</b> actions should you perform, in sequence?</p>"},
+    fields:[
+      {label:{fr:"Étape 1",en:"Step 1"}, hint:{fr:"première action",en:"first action"},
+       opts:{fr:["Créer un pipeline de déploiement", "Créer l'étape QA", "Assigner les espaces de travail", "Créer une règle de déploiement", "Connecter les espaces à Git"],en:["Create a deployment pipeline", "Create the QA stage", "Assign workspaces", "Create a deployment rule", "Connect the workspaces to Git"]}, ans:0},
+      {label:{fr:"Étape 2",en:"Step 2"}, hint:{fr:"deuxième action",en:"second action"},
+       opts:{fr:["Créer un pipeline de déploiement", "Créer l'étape QA", "Assigner les espaces de travail", "Créer une règle de déploiement", "Connecter les espaces à Git"],en:["Create a deployment pipeline", "Create the QA stage", "Assign workspaces", "Create a deployment rule", "Connect the workspaces to Git"]}, ans:1},
+      {label:{fr:"Étape 3",en:"Step 3"}, hint:{fr:"troisième action",en:"third action"},
+       opts:{fr:["Créer un pipeline de déploiement", "Créer l'étape QA", "Assigner les espaces de travail", "Créer une règle de déploiement", "Connecter les espaces à Git"],en:["Create a deployment pipeline", "Create the QA stage", "Assign workspaces", "Create a deployment rule", "Connect the workspaces to Git"]}, ans:2}
+    ],
+    explain:{fr:"<p>Un pipeline de déploiement se crée avec <b>trois étapes par défaut</b> (Development, Test, Production), mais on peut en définir de 2 à 10 au moment de la création. L'ordre est donc :</p><ol><li><b>Créer le pipeline de déploiement.</b></li><li><b>Créer l'étape QA</b> : une quatrième étape, entre Test et Production.</li><li><b>Assigner les espaces de travail</b> à chaque étape : il faut que les quatre étapes existent avant d'y rattacher les quatre espaces.</li></ol><ul><li><b>Règle de déploiement</b> : elle se configure sur une étape déjà alimentée ; elle n'est pas nécessaire pour mettre le pipeline en place.</li><li><b>Intégration Git</b> : c'est un autre mécanisme de gestion de versions, pas une étape du pipeline.</li></ul><p class=\"note\">Le mode PPU suffit : les pipelines de déploiement fonctionnent avec Premium, PPU et les capacités Fabric.</p>",
+      en:"<p>A deployment pipeline is created with <b>three stages by default</b> (Development, Test, Production), but you can define 2 to 10 when you create it. So the order is:</p><ol><li><b>Create the deployment pipeline.</b></li><li><b>Create the QA stage</b>: a fourth stage, between Test and Production.</li><li><b>Assign the workspaces</b> to each stage: all four stages must exist before the four workspaces can be attached.</li></ol><ul><li><b>Deployment rule</b>: configured on a stage that already has content; not needed to set the pipeline up.</li><li><b>Git integration</b>: a separate version-control mechanism, not a pipeline step.</li></ul><p class=\"note\">PPU is enough: deployment pipelines work with Premium, PPU and Fabric capacities.</p>"}
+  },
+  {
+    id:"q152", kind:"single", type:T1,
+    title:{fr:"Rôle minimal pour publier rapports et modèles",en:"Least role to publish reports and models"},
+    stem:{fr:"<p>Vous avez l'espace de travail Fabric <b>Workspace1</b> et l'utilisateur <b>User1</b>. User1 doit pouvoir, dans Workspace1 :</p><ul><li>créer des tableaux de bord ;</li><li>publier des modèles sémantiques ;</li><li>créer et publier des rapports.</li></ul><p>La solution doit respecter le principe du moindre privilège.</p><p class=\"ask\">Quel rôle d'espace de travail devez-vous attribuer à User1 ?</p>",
+          en:"<p>You have a Fabric workspace named <b>Workspace1</b> and a user named <b>User1</b>. User1 must be able to, in Workspace1:</p><ul><li>create dashboards;</li><li>publish semantic models;</li><li>create and publish reports.</li></ul><p>The solution must follow the principle of least privilege.</p><p class=\"ask\">Which workspace role should you assign to User1?</p>"},
+    options:[
+      {k:"A", fr:"Contributor", en:"Contributor"},
+      {k:"B", fr:"Member", en:"Member"},
+      {k:"C", fr:"Viewer", en:"Viewer"},
+      {k:"D", fr:"Admin", en:"Admin"}
+    ],
+    answer:["A"],
+    explain:{fr:"<p><b>Contributor</b> est le premier rôle qui permet de <b>créer, modifier et publier du contenu</b> dans un espace : rapports, tableaux de bord, modèles sémantiques.</p><ul><li><b>Viewer</b> : lecture seule, aucune publication.</li><li><b>Member</b> : ajoute le partage d'éléments et l'ajout de membres — inutile ici, donc trop large.</li><li><b>Admin</b> : gestion complète de l'espace, y compris sa suppression — trop large.</li></ul>",
+      en:"<p><b>Contributor</b> is the first role that can <b>create, edit and publish content</b> in a workspace: reports, dashboards, semantic models.</p><ul><li><b>Viewer</b>: read-only, no publishing.</li><li><b>Member</b>: adds sharing items and adding members — not needed here, so too broad.</li><li><b>Admin</b>: full control of the workspace, including deleting it — too broad.</li></ul>"}
+  },
+  {
+    id:"q153", kind:"fields", type:TH,
+    title:{fr:"URL XMLA pour un utilisateur externe (DAX Studio)",en:"XMLA URL for an external user (DAX Studio)"},
+    stem:{fr:"<p>Votre tenant Microsoft Entra s'appelle <b>contoso.com</b>. L'utilisateur externe <b>user1@fabrikam.com</b> a accès au rapport Report1 de l'espace <b>Workspace1</b>, qui contient aussi le modèle sémantique <b>Model1</b>. Vous avez activé l'endpoint XMLA en lecture-écriture pour permettre la modélisation avancée avec <b>DAX Studio</b>.</p><p>Vous devez fournir à user1@fabrikam.com l'URL qui lui permettra de se connecter avec DAX Studio :</p><pre class=\"code\">powerbi://api.powerbi.com/v1.0/ ❶ / ❷</pre><p class=\"ask\">Comment devez-vous compléter l'URL ?</p>",
+          en:"<p>Your Microsoft Entra tenant is <b>contoso.com</b>. External user <b>user1@fabrikam.com</b> has access to report Report1 in workspace <b>Workspace1</b>, which also contains semantic model <b>Model1</b>. You enabled read-write on the XMLA endpoint to provide advanced semantic modelling with <b>DAX Studio</b>.</p><p>You need to provide user1@fabrikam.com with a URL that enables connectivity from DAX Studio:</p><pre class=\"code\">powerbi://api.powerbi.com/v1.0/ ❶ / ❷</pre><p class=\"ask\">How should you complete the URL?</p>"},
+    fields:[
+      {label:{fr:"❶ Tenant",en:"❶ Tenant"}, hint:{fr:"segment après v1.0/",en:"segment after v1.0/"},
+       opts:{fr:["myorg", "common", "contoso.com", "fabrikam.com"],en:["myorg", "common", "contoso.com", "fabrikam.com"]}, ans:2},
+      {label:{fr:"❷ Cible",en:"❷ Target"}, hint:{fr:"dernier segment",en:"last segment"},
+       opts:{fr:["Workspace1", "Model1", "Report1"],en:["Workspace1", "Model1", "Report1"]}, ans:0}
+    ],
+    explain:{fr:"<p>L'URL d'un espace via XMLA a la forme <code class=\"inl\">powerbi://api.powerbi.com/v1.0/&lt;tenant&gt;/&lt;espace&gt;</code>.</p><ul><li><b>❶ contoso.com</b> — un utilisateur interne peut écrire <code class=\"inl\">myorg</code>, qui désigne son propre tenant. Un invité B2B, lui, appartient à fabrikam.com : <code class=\"inl\">myorg</code> le renverrait vers son tenant d'origine. Il faut donc nommer le tenant <b>qui héberge l'espace</b>, contoso.com.</li><li><b>❷ Workspace1</b> — l'URL pointe vers l'<b>espace de travail</b>. Le modèle Model1 se choisit ensuite dans DAX Studio (c'est le catalogue initial), et un rapport n'est jamais une cible XMLA.</li></ul>",
+      en:"<p>The XMLA URL of a workspace has the form <code class=\"inl\">powerbi://api.powerbi.com/v1.0/&lt;tenant&gt;/&lt;workspace&gt;</code>.</p><ul><li><b>❶ contoso.com</b> — an internal user can write <code class=\"inl\">myorg</code>, which means their own tenant. A B2B guest belongs to fabrikam.com: <code class=\"inl\">myorg</code> would send them to their home tenant. So you name the tenant <b>that hosts the workspace</b>, contoso.com.</li><li><b>❷ Workspace1</b> — the URL points to the <b>workspace</b>. Model1 is picked afterwards in DAX Studio (it is the initial catalog), and a report is never an XMLA target.</li></ul>"}
   }
   ]
 },
@@ -6809,9 +6854,9 @@ CREATE TABLE schema2.city AS CLONE OF schema1.city
       {k:"C", fr:"TRUNCATE TABLE et INSERT", en:"TRUNCATE TABLE and INSERT"},
       {k:"D", fr:"CREATE TABLE AS SELECT", en:"CREATE TABLE AS SELECT"}
     ],
-    answer:["A"],
-    explain:{fr:"<p>Une SCD Type 2 se charge en deux temps : <b>UPDATE</b> pour fermer la version courante des lignes modifiées (date de fin, indicateur courant), puis <b>INSERT</b> des nouvelles versions et des nouveaux membres. On ne touche ainsi que les lignes concernées.</p><ul><li><b>TRUNCATE + INSERT</b> — réécrit toute la dimension et détruit l'historique.</li><li><b>CTAS</b> — recrée une table complète à chaque chargement.</li><li><b>MERGE</b> — longtemps non pris en charge par l'entrepôt Fabric, d'où la réponse attendue.</li></ul>",
-      en:"<p>A Type 2 SCD loads in two steps: <b>UPDATE</b> to close the current version of changed rows (end date, current flag), then <b>INSERT</b> the new versions and new members. Only the affected rows are touched.</p><ul><li><b>TRUNCATE + INSERT</b> — rewrites the whole dimension and destroys history.</li><li><b>CTAS</b> — rebuilds a full table on every load.</li><li><b>MERGE</b> — long unsupported in the Fabric warehouse, hence the expected answer.</li></ul>"}
+    answer:["B"],
+    explain:{fr:"<p><b>MERGE</b> compare la source et la dimension en une seule passe et, dans la même instruction, ferme la version courante des lignes modifiées et insère les nouvelles versions et les nouveaux membres. La source n'est lue qu'une fois : c'est le chargement le plus économe pour une grande SCD Type 2. L'entrepôt Fabric prend en charge MERGE (préversion en septembre 2025, disponibilité générale en janvier 2026).</p><ul><li><b>UPDATE puis INSERT</b> — fonctionne, mais parcourt la source et la cible deux fois. C'était la réponse attendue quand l'entrepôt ne connaissait pas MERGE.</li><li><b>TRUNCATE + INSERT</b> — réécrit toute la dimension et détruit l'historique.</li><li><b>CTAS</b> — recrée une table complète à chaque chargement.</li></ul>",
+      en:"<p><b>MERGE</b> compares the source and the dimension in a single pass and, in the same statement, closes the current version of changed rows and inserts new versions and new members. The source is read once: the leanest load for a large Type 2 SCD. The Fabric warehouse supports MERGE (preview in September 2025, generally available in January 2026).</p><ul><li><b>UPDATE then INSERT</b> — works, but scans the source and the target twice. It was the expected answer while the warehouse had no MERGE.</li><li><b>TRUNCATE + INSERT</b> — rewrites the whole dimension and destroys history.</li><li><b>CTAS</b> — rebuilds a full table on every load.</li></ul>"}
   },
   {
     id:"q288", kind:"single", type:T1,
@@ -6955,52 +7000,12 @@ RETURN Result</pre>
     <p class="ask">How should you complete the DAX code?</p>`},
     fields:[
       {label:{fr:"❶ Expression à agréger",en:"❶ Expression to aggregate"}, hint:{fr:"1er argument de CALCULATE",en:"1st CALCULATE argument"},
-       opts:{fr:["AVERAGE('Survey'[Response Value]),","AVERAGEA('Question'[Question Text]),","AVERAGEX(VALUES('Survey'[Customer Key]),"],en:["AVERAGE('Survey'[Response Value]),","AVERAGEA('Question'[Question Text]),","AVERAGEX(VALUES('Survey'[Customer Key]),"]}, ans:2},
+       opts:{fr:["AVERAGE('Survey'[Response Value]),","AVERAGEA('Question'[Question Text]),","AVERAGEX(VALUES('Survey'[Customer Key]),"],en:["AVERAGE('Survey'[Response Value]),","AVERAGEA('Question'[Question Text]),","AVERAGEX(VALUES('Survey'[Customer Key]),"]}, ans:0},
       {label:{fr:"❷ Filtre",en:"❷ Filter"}, hint:{fr:"2e argument de CALCULATE",en:"2nd CALCULATE argument"},
        opts:{fr:["LastCurrentDate,","NumberOfMonths,","Period,"],en:["LastCurrentDate,","NumberOfMonths,","Period,"]}, ans:2}
     ],
-    explain:{fr:`
-      <p class="why">Commencez par ❷ : c'est le plus facile</p>
-      <p><code class="inl">CALCULATE</code> n'accepte comme arguments suivants que des <b>filtres</b> : une table, ou une condition booléenne. Regardez la nature des trois candidats :</p>
-      <div class="tbl-wrap"><table class="schema">
-        <tr><th>Option</th><th>Nature</th><th>Verdict</th></tr>
-        <tr><td class="m">LastCurrentDate</td><td>Scalaire (une seule date)</td><td>Pas un filtre</td></tr>
-        <tr><td class="m">NumberOfMonths</td><td>Scalaire (le nombre 12)</td><td>Pas un filtre</td></tr>
-        <tr><td class="m">Period</td><td><b>Table</b> de dates retournée par DATESINPERIOD</td><td><b>Correct</b></td></tr>
-      </table></div>
-      <p><code class="inl">DATESINPERIOD</code> retourne une table, pas une valeur : seul <code class="inl">Period</code> peut filtrer CALCULATE. Les deux autres sont des variables déjà consommées à la ligne du dessus.</p>
-      <p class="why">❶ L'expression à agréger</p>
-      <ul>
-        <li><b>AVERAGEA('Question'[Question Text])</b> — éliminée. <i>Question Text</i> contient du texte. <code class="inl">AVERAGEA</code> traite le texte comme zéro : la mesure renverrait 0. Absurde.</li>
-        <li><b>AVERAGE('Survey'[Response Value])</b> — moyenne simple de toutes les lignes. Lecture naturelle de <i>average of all the surveys</i>, mais chaque client pèse proportionnellement au nombre d'enquêtes qu'il a remplies.</li>
-        <li><b>AVERAGEX(VALUES('Survey'[Customer Key]),</b> — réponse retenue. Moyenne par client, puis moyenne de ces moyennes. Neutralise le biais des clients qui remplissent beaucoup d'enquêtes : chacun pèse le même poids dans le score global.</li>
-      </ul>
-      <p class="why">Point de vigilance sur la syntaxe</p>
-      <p>L'option retenue se termine par une virgule : <code class="inl">...[Customer Key]),</code>. C'est le signal que le contenu du menu n'est qu'un <b>fragment</b>, et que la suite de l'expression AVERAGEX est imprimée ailleurs à l'écran. Si l'on assemblait littéralement ❶ + ❷, on obtiendrait <code class="inl">AVERAGEX(VALUES(...), Period, ...)</code> : la parenthèse d'AVERAGEX ne se refermerait jamais.</p>
-      <p class="why">Le rôle du troisième filtre, déjà imprimé</p>
-      <p><code class="inl">'Survey Question'[Question Title] = "Overall Satisfaction"</code> correspond à la phrase du dossier : <i>« The third question in each survey response is an overall satisfaction score »</i>. Sans ce filtre, la moyenne mélangerait les réponses de toutes les questions.</p>
-      <p class="note"><b>Deux réflexes sur les questions DAX à trous.</b> Traitez d'abord le menu en <b>position de filtre</b> : la contrainte y est syntaxique, donc binaire. Puis, quand une option ouvre une parenthèse, vérifiez qu'elle se referme correctement avec le code déjà imprimé. Mémorisez la distinction plutôt que la réponse brute : <code class="inl">AVERAGE(col)</code> = moyenne de toutes les lignes ; <code class="inl">AVERAGEX(VALUES(clé), expr)</code> = moyenne par entité puis moyenne des moyennes.</p>`,
-      en:`
-      <p class="why">Start with ❷: it is the easier half</p>
-      <p><code class="inl">CALCULATE</code> accepts only <b>filters</b> as its subsequent arguments: a table, or a boolean condition. Look at the nature of the three candidates:</p>
-      <div class="tbl-wrap"><table class="schema">
-        <tr><th>Option</th><th>Nature</th><th>Verdict</th></tr>
-        <tr><td class="m">LastCurrentDate</td><td>Scalar (a single date)</td><td>Not a filter</td></tr>
-        <tr><td class="m">NumberOfMonths</td><td>Scalar (the number 12)</td><td>Not a filter</td></tr>
-        <tr><td class="m">Period</td><td><b>Table</b> of dates returned by DATESINPERIOD</td><td><b>Correct</b></td></tr>
-      </table></div>
-      <p><code class="inl">DATESINPERIOD</code> returns a table, not a value: only <code class="inl">Period</code> can filter CALCULATE. The other two are variables already consumed on the line above.</p>
-      <p class="why">❶ The expression to aggregate</p>
-      <ul>
-        <li><b>AVERAGEA('Question'[Question Text])</b> — eliminated. <i>Question Text</i> contains text. <code class="inl">AVERAGEA</code> treats text as zero: the measure would return 0. Absurd.</li>
-        <li><b>AVERAGE('Survey'[Response Value])</b> — a plain average across all rows. The natural reading of <i>average of all the surveys</i>, but each customer weighs in proportion to how many surveys they completed.</li>
-        <li><b>AVERAGEX(VALUES('Survey'[Customer Key]),</b> — the retained answer. An average per customer, then an average of those averages. It neutralises the bias from customers who fill in many surveys: each carries equal weight in the overall score.</li>
-      </ul>
-      <p class="why">A syntax point to watch</p>
-      <p>The retained option ends in a comma: <code class="inl">...[Customer Key]),</code>. That signals the menu's content is only a <b>fragment</b>, and the rest of the AVERAGEX expression is printed elsewhere on screen. If you assembled ❶ + ❷ literally you would get <code class="inl">AVERAGEX(VALUES(...), Period, ...)</code>: AVERAGEX's parenthesis would never close.</p>
-      <p class="why">The role of the third filter, already printed</p>
-      <p><code class="inl">'Survey Question'[Question Title] = "Overall Satisfaction"</code> matches the dossier's sentence: <i>"The third question in each survey response is an overall satisfaction score"</i>. Without that filter the average would mix answers from every question.</p>
-      <p class="note"><b>Two reflexes for fill-in-the-blank DAX.</b> Handle the blank in <b>filter position</b> first: the constraint there is syntactic, therefore binary. Then, when an option opens a parenthesis, check it closes correctly against the printed code. Memorise the distinction rather than the raw answer: <code class="inl">AVERAGE(col)</code> = average over all rows; <code class="inl">AVERAGEX(VALUES(key), expr)</code> = average per entity, then average of averages.</p>`}
+    explain:{fr:"<p class=\"why\">❷ — le filtre</p><p>Après la première expression, <code class=\"inl\">CALCULATE</code> n'accepte que des <b>filtres</b>. <code class=\"inl\">LastCurrentDate</code> (une date) et <code class=\"inl\">NumberOfMonths</code> (le nombre 12) sont des scalaires. Seul <code class=\"inl\">Period</code>, la <b>table de dates</b> renvoyée par <code class=\"inl\">DATESINPERIOD</code>, limite le calcul aux 12 derniers mois jusqu'à la date choisie.</p><p class=\"why\">❶ — l'expression</p><p>Le dossier Litware demande <i>la moyenne du score de satisfaction globale de toutes les enquêtes soumises</i> sur la période : c'est <code class=\"inl\">AVERAGE('Survey'[Response Value])</code>, la moyenne de toutes les réponses qui restent après les filtres.</p><ul><li><b>AVERAGEA('Question'[Question Text])</b> — la colonne contient du texte, que AVERAGEA compte comme zéro.</li><li><b>AVERAGEX(VALUES('Survey'[Customer Key]),</b> — calculerait une moyenne par client puis la moyenne de ces moyennes : ce n'est plus la moyenne de toutes les enquêtes, et le fragment laisserait la parenthèse d'AVERAGEX ouverte.</li></ul><p>Le troisième filtre, déjà écrit, <code class=\"inl\">'Survey Question'[Question Title] = \"Overall Satisfaction\"</code>, garde uniquement la question de satisfaction globale.</p><p class=\"note\"><b>Le réflexe.</b> Dans un DAX à trous, traitez d'abord la case en position de filtre : seule une table ou une condition y est valide.</p>",
+      en:"<p class=\"why\">❷ — the filter</p><p>After its first expression, <code class=\"inl\">CALCULATE</code> only accepts <b>filters</b>. <code class=\"inl\">LastCurrentDate</code> (a date) and <code class=\"inl\">NumberOfMonths</code> (the number 12) are scalars. Only <code class=\"inl\">Period</code>, the <b>table of dates</b> returned by <code class=\"inl\">DATESINPERIOD</code>, limits the calculation to the last 12 months up to the selected date.</p><p class=\"why\">❶ — the expression</p><p>The Litware dossier asks for <i>the average overall satisfaction score of all the surveys submitted</i> in the period: that is <code class=\"inl\">AVERAGE('Survey'[Response Value])</code>, the average of every response left after the filters.</p><ul><li><b>AVERAGEA('Question'[Question Text])</b> — the column holds text, which AVERAGEA counts as zero.</li><li><b>AVERAGEX(VALUES('Survey'[Customer Key]),</b> — would average per customer, then average those averages: no longer the average of all surveys, and the fragment would leave AVERAGEX's parenthesis open.</li></ul><p>The third filter, already printed, <code class=\"inl\">'Survey Question'[Question Title] = \"Overall Satisfaction\"</code>, keeps only the overall satisfaction question.</p><p class=\"note\"><b>The reflex.</b> In fill-in-the-blank DAX, handle the blank in filter position first: only a table or a condition is valid there.</p>"}
   },
   {
     id:"q303", kind:"fields", type:TD,
@@ -8559,14 +8564,14 @@ CALCULATE ( [Sales], KEEPFILTERS ( Product[Color] = "Red" ) )</pre>
           en:"<p>Model1 contains <b>FactPackageEvents</b> (PackageID, CarrierID), <b>DimPackage</b> and <b>DimCarrier</b>. Report1 must deliver <b>near-real-time</b> shipping data about many packages while keeping <b>high query performance</b>.</p><p class=\"ask\">Which storage mode should you select for each table?</p>"},
     fields:[
       {label:{fr:"FactPackageEvents",en:"FactPackageEvents"}, hint:{fr:"table de faits",en:"fact table"},
-       opts:{fr:["DirectQuery", "Dual", "Hybrid", "Import"],en:["DirectQuery", "Dual", "Hybrid", "Import"]}, ans:2},
+       opts:{fr:["DirectQuery", "Dual", "Hybrid", "Import"],en:["DirectQuery", "Dual", "Hybrid", "Import"]}, ans:0},
       {label:{fr:"DimPackage",en:"DimPackage"}, hint:{fr:"dimension",en:"dimension"},
        opts:{fr:["DirectQuery", "Dual", "Hybrid", "Import"],en:["DirectQuery", "Dual", "Hybrid", "Import"]}, ans:1},
       {label:{fr:"DimCarrier",en:"DimCarrier"}, hint:{fr:"dimension",en:"dimension"},
        opts:{fr:["DirectQuery", "Dual", "Hybrid", "Import"],en:["DirectQuery", "Dual", "Hybrid", "Import"]}, ans:1}
     ],
-    explain:{fr:"<p>La table de faits doit montrer les événements récents sans attendre un import, tout en restant rapide sur l'historique : une table <b>Hybrid</b> (partitions anciennes importées + partition récente en DirectQuery, via le refresh incrémentiel). Les dimensions sont en <b>Dual</b> : servies depuis la mémoire quand la requête est en Import, et capables de se joindre à la source quand la partie DirectQuery est interrogée — sans relation « limitée » ni aller-retour inutile.</p>",
-      en:"<p>The fact table must show recent events without waiting for an import, while staying fast on history: a <b>Hybrid</b> table (older partitions imported + recent partition in DirectQuery, through incremental refresh). The dimensions are <b>Dual</b>: served from memory when the query is in Import, and able to join at the source when the DirectQuery part is queried — no limited relationships, no wasted round trips.</p>"}
+    explain:{fr:"<p>Pour des données <b>quasi temps réel</b>, la table de faits passe en <b>DirectQuery</b> : chaque requête lit la source, donc les derniers événements sont toujours visibles, sans attendre une actualisation.</p><p>Les dimensions DimPackage et DimCarrier passent en <b>Dual</b> : servies depuis la mémoire pour les segments et les listes (rapide), et jointes à la source quand elles accompagnent la table de faits en DirectQuery, sans relation limitée.</p><ul><li><b>Import</b> sur une dimension — elle serait figée entre deux actualisations et ses relations avec la table DirectQuery deviendraient limitées.</li><li><b>DirectQuery</b> sur les dimensions — chaque segment interrogerait la source : plus lent, sans gain de fraîcheur.</li></ul>",
+      en:"<p>For <b>near-real-time</b> data, the fact table goes to <b>DirectQuery</b>: every query reads the source, so the latest events are always visible without waiting for a refresh.</p><p>Dimensions DimPackage and DimCarrier go to <b>Dual</b>: served from memory for slicers and lists (fast), and joined at the source when they accompany the DirectQuery fact table, with no limited relationship.</p><ul><li><b>Import</b> on a dimension — it would be frozen between refreshes and its relationships with the DirectQuery table would become limited.</li><li><b>DirectQuery</b> on the dimensions — every slicer would query the source: slower, with no freshness gain.</li></ul>"}
   },
   {
     id:"q337", kind:"fields", type:TH,
@@ -8597,6 +8602,80 @@ CALCULATE ( [Sales], KEEPFILTERS ( Product[Color] = "Red" ) )</pre>
     ],
     explain:{fr:"<ul><li><b>Erreur sans ventes : Non.</b> <code class=\"inl\">DIVIDE</code> gère la division par zéro et retourne BLANK au lieu d'une erreur.</li><li><b>Ratio produit / tous produits : Oui.</b> Le numérateur respecte le filtre du produit courant, le dénominateur l'efface.</li><li><b>Dénominateur calculé avec le contexte modifié par REMOVEFILTERS : Oui.</b> <code class=\"inl\">CALCULATE</code> retire les filtres de la table Product avant d'évaluer la mesure ; les filtres sur Location restent actifs.</li></ul>",
       en:"<ul><li><b>Error with no sales: No.</b> <code class=\"inl\">DIVIDE</code> handles division by zero and returns BLANK instead of an error.</li><li><b>Product / all-products ratio: Yes.</b> The numerator keeps the current product filter, the denominator removes it.</li><li><b>Denominator evaluated in the context modified by REMOVEFILTERS: Yes.</b> <code class=\"inl\">CALCULATE</code> clears the Product table's filters before evaluating the measure; filters on Location remain.</li></ul>"}
+  },
+  {
+    id:"q339", kind:"single", type:T1,
+    title:{fr:"Laisser l'utilisateur choisir l'axe d'un graphique",en:"Letting users pick a chart's axis"},
+    stem:{fr:"<p>Un modèle sémantique Power BI contient une seule table <b>Orders</b> avec les colonnes <b>Product Name</b>, <b>Order Date</b> et <b>Quantity</b>. La page <b>Inventory</b> d'un rapport contient un segment sur Product Name et un histogramme groupé qui affiche Quantity par Order Date.</p><p>Les utilisateurs doivent pouvoir choisir d'afficher dans le graphique <b>Quantity par Product Name ou Quantity par Order Date</b>. La solution doit minimiser l'effort de développement.</p><p class=\"ask\">Que devez-vous créer ?</p>",
+          en:"<p>A Power BI semantic model contains a single table named <b>Orders</b> with columns <b>Product Name</b>, <b>Order Date</b> and <b>Quantity</b>. A report page named <b>Inventory</b> contains a slicer on Product Name and a clustered column chart that shows Quantity by Order Date.</p><p>Users must be able to choose whether the chart displays <b>Quantity by Product Name or Quantity by Order Date</b>. The solution must minimise development effort.</p><p class=\"ask\">What should you create?</p>"},
+    options:[
+      {k:"A", fr:"une mesure", en:"a measure"},
+      {k:"B", fr:"une chaîne de format dynamique", en:"a dynamic format string"},
+      {k:"C", fr:"un field parameter", en:"a field parameter"},
+      {k:"D", fr:"un calculation group", en:"a calculation group"}
+    ],
+    answer:["C"],
+    explain:{fr:"<p>Un <b>field parameter</b> (paramètre de champ) crée une table de champs et un segment : placé sur l'axe du graphique, il laisse l'utilisateur <b>basculer entre Product Name et Order Date</b> sans aucun DAX à écrire.</p><ul><li><b>Une mesure</b> — renvoie une valeur ; elle ne change pas la colonne de l'axe.</li><li><b>Une chaîne de format dynamique</b> — change l'affichage d'une valeur (devise, décimales), pas les champs du visuel.</li><li><b>Un calculation group</b> — applique une logique à des mesures ; il ne remplace pas une dimension sur un axe et demande plus de travail.</li></ul>",
+      en:"<p>A <b>field parameter</b> creates a table of fields and a slicer: placed on the chart's axis, it lets users <b>switch between Product Name and Order Date</b> with no DAX to write.</p><ul><li><b>A measure</b> — returns a value; it does not change the axis column.</li><li><b>A dynamic format string</b> — changes how a value is displayed (currency, decimals), not the fields of the visual.</li><li><b>A calculation group</b> — applies logic to measures; it does not swap a dimension on an axis and takes more work.</li></ul>"}
+  },
+  {
+    id:"q340", kind:"fields", type:TH,
+    title:{fr:"Campagnes : table de pont et cardinalité",en:"Campaigns: bridge table and cardinality"},
+    stem:{fr:"<p>Le modèle sémantique <b>Model1</b> contient des ventes, des produits, des magasins et des campagnes. Un produit et un magasin peuvent faire partie de <b>plusieurs campagnes</b>, et plusieurs campagnes actives peuvent exister <b>en même temps</b>. Vous prévoyez un rapport <b>Report1</b> affichant les ventes réalisées après une campagne pour un magasin donné.</p><p>Vous devez ajouter une table à Model1 et configurer la cardinalité de ses relations.</p><p class=\"ask\">Que devez-vous configurer ?</p>",
+          en:"<p>Semantic model <b>Model1</b> contains sales, products, stores and campaigns. A product and a store can be part of <b>multiple campaigns</b>, and multiple active campaigns can exist <b>simultaneously</b>. You plan a report named <b>Report1</b> that displays sales made after a campaign for a given store.</p><p>You need to add a table to Model1 and configure cardinality for the table's relationships.</p><p class=\"ask\">What should you configure?</p>"},
+    fields:[
+      {label:{fr:"Type de table",en:"Table type"}, hint:{fr:"table à ajouter",en:"table to add"},
+       opts:{fr:["Bridging", "Dim", "Fact"],en:["Bridging", "Dim", "Fact"]}, ans:0},
+      {label:{fr:"Cardinalité",en:"Cardinality"}, hint:{fr:"relations de la nouvelle table",en:"relationships of the new table"},
+       opts:{fr:["1:*", "1:1", "*:*"],en:["1:*", "1:1", "*:*"]}, ans:0}
+    ],
+    explain:{fr:"<p>Produits et magasins d'un côté, campagnes de l'autre : la relation est <b>plusieurs-à-plusieurs</b>. Dans un schéma en étoile, on la résout avec une <b>table de pont</b> (bridging) qui contient une ligne par association campagne–produit–magasin.</p><p>Chaque dimension (Campaign, Product, Store) se relie au pont en <b>un-à-plusieurs (1:*)</b> : une campagne apparaît dans plusieurs lignes du pont, chaque ligne du pont pointe vers une seule campagne.</p><ul><li><b>Dim</b> ou <b>Fact</b> — une dimension ou une table de faits de plus ne résout pas l'association multiple.</li><li><b>1:1</b> — supposerait qu'un produit n'appartient qu'à une campagne, ce que l'énoncé exclut.</li></ul>",
+      en:"<p>Products and stores on one side, campaigns on the other: the relationship is <b>many-to-many</b>. In a star schema you resolve it with a <b>bridge table</b> (bridging) holding one row per campaign–product–store association.</p><p>Each dimension (Campaign, Product, Store) relates to the bridge as <b>one-to-many (1:*)</b>: a campaign appears in several bridge rows, each bridge row points to a single campaign.</p><ul><li><b>Dim</b> or <b>Fact</b> — another dimension or fact table does not resolve the multiple association.</li><li><b>1:1</b> — would assume a product belongs to a single campaign, which the stem rules out.</li></ul>"}
+  },
+  {
+    id:"q341", kind:"multi", type:TM,
+    title:{fr:"Partitionner un modèle sémantique : deux outils",en:"Partitioning a semantic model: two tools"},
+    stem:{fr:"<p>Le modèle sémantique <b>Model1</b> contient une table de faits de <b>plusieurs millions de lignes</b> de données d'expédition. Vous devez activer le <b>partitionnement</b> pour améliorer les performances de requête et la gestion de Model1.</p><p class=\"ask\">Quels <b>deux</b> outils pouvez-vous utiliser ? Chaque bonne réponse est une solution complète.</p>",
+          en:"<p>Semantic model <b>Model1</b> contains a fact table with <b>millions of rows</b> of shipment data. You need to enable <b>partitioning</b> to improve the query performance and manageability of Model1.</p><p class=\"ask\">Which <b>two</b> tools can you use? Each correct answer presents a complete solution.</p>"},
+    options:[
+      {k:"A", fr:"Tabular Editor", en:"Tabular Editor"},
+      {k:"B", fr:"DAX Studio", en:"DAX Studio"},
+      {k:"C", fr:"Microsoft Power BI Desktop", en:"Microsoft Power BI Desktop"},
+      {k:"D", fr:"le service Microsoft Power BI", en:"the Microsoft Power BI service"},
+      {k:"E", fr:"Microsoft SQL Server Management Studio (SSMS)", en:"Microsoft SQL Server Management Studio (SSMS)"}
+    ],
+    answer:["A", "D"],
+    explain:{fr:"<p>Corrigé de référence : <b>Tabular Editor</b> et <b>le service Power BI</b>.</p><ul><li><b>Tabular Editor</b> — crée, fusionne et modifie les partitions d'une table directement dans le modèle, en local ou via l'endpoint XMLA.</li><li><b>Le service Power BI</b> — c'est là que les partitions d'une table soumise à une stratégie d'<b>actualisation incrémentielle</b> sont créées et gérées : à chaque actualisation dans le service, il ajoute, actualise et fusionne les partitions de période.</li><li><b>DAX Studio</b> — interroge et analyse un modèle ; il ne modifie pas sa structure.</li><li><b>Power BI Desktop</b> — définit la stratégie, mais ne crée ni n'affiche les partitions : elles n'existent qu'après publication.</li></ul><p class=\"note\"><b>À savoir.</b> SSMS peut aussi scripter des partitions via l'endpoint XMLA, mais ce n'est pas la paire retenue par le corrigé.</p>",
+      en:"<p>Reference key: <b>Tabular Editor</b> and <b>the Power BI service</b>.</p><ul><li><b>Tabular Editor</b> — creates, merges and edits a table's partitions directly in the model, locally or through the XMLA endpoint.</li><li><b>The Power BI service</b> — where the partitions of a table under an <b>incremental refresh</b> policy are created and managed: on each refresh in the service it adds, refreshes and merges the period partitions.</li><li><b>DAX Studio</b> — queries and analyses a model; it does not change its structure.</li><li><b>Power BI Desktop</b> — defines the policy, but neither creates nor shows the partitions: they only exist after publishing.</li></ul><p class=\"note\"><b>Good to know.</b> SSMS can also script partitions through the XMLA endpoint, but it is not the pair the key retains.</p>"}
+  },
+  {
+    id:"q342", kind:"single", type:T1,
+    title:{fr:"Mode de stockage : rendu rapide et flexibilité DAX",en:"Storage mode: fast rendering and DAX flexibility"},
+    stem:{fr:"<p>Vous avez un tenant Fabric. Vous devez créer un modèle sémantique qui offre un <b>rendu rapide des rapports</b>, <b>minimise la latence des requêtes</b> et <b>maximise la flexibilité des calculs DAX</b>.</p><p class=\"ask\">Quel mode de stockage devez-vous choisir ?</p>",
+          en:"<p>You have a Fabric tenant. You need to create a semantic model that delivers <b>fast report rendering</b>, <b>minimises query latency</b> and <b>maximises flexibility for DAX calculations</b>.</p><p class=\"ask\">Which storage mode should you select?</p>"},
+    options:[
+      {k:"A", fr:"Import", en:"Import"},
+      {k:"B", fr:"Direct Lake", en:"Direct Lake"},
+      {k:"C", fr:"Mode composite", en:"Composite Mode"},
+      {k:"D", fr:"DirectQuery", en:"DirectQuery"}
+    ],
+    answer:["B"],
+    explain:{fr:"<p><b>Direct Lake</b> lit les tables Delta de OneLake directement en mémoire, dans le même moteur VertiPaq qu'Import : rendu rapide, sans la copie ni l'attente d'une actualisation complète, et sans les limites DAX du DirectQuery.</p><ul><li><b>Import</b> — rapide aussi, mais les données ne sont à jour qu'après chaque actualisation planifiée : la latence des données est plus grande.</li><li><b>DirectQuery</b> — chaque visuel interroge la source : rendu plus lent et fonctions DAX limitées.</li><li><b>Composite</b> — mélange Import et DirectQuery ; la partie DirectQuery garde ses lenteurs et ses limites.</li></ul>",
+      en:"<p><b>Direct Lake</b> reads OneLake Delta tables straight into memory, in the same VertiPaq engine as Import: fast rendering, without the copy or the wait of a full refresh, and without DirectQuery's DAX limits.</p><ul><li><b>Import</b> — fast too, but data is only current after each scheduled refresh: data latency is higher.</li><li><b>DirectQuery</b> — every visual queries the source: slower rendering and restricted DAX.</li><li><b>Composite</b> — mixes Import and DirectQuery; the DirectQuery part keeps its slowness and limits.</li></ul>"}
+  },
+  {
+    id:"q343", kind:"single", type:T1,
+    title:{fr:"Format de devise piloté par une mesure",en:"Currency format driven by a measure"},
+    stem:{fr:"<p>Vous concevez le modèle sémantique <b>Model1</b>. La mesure <b>Measure1</b> renvoie le total des ventes. La table <b>Currency</b> contient une colonne <b>Format</b> avec une chaîne de format par devise : <code class=\"inl\">$#,##0.00</code>, <code class=\"inl\">€#,##0.00</code> ou <code class=\"inl\">¥#,##0.00</code>. Dans le rapport, Measure1 doit s'afficher avec <b>deux décimales et le symbole de la devise sélectionnée</b>. Vous avez créé :</p><pre class=\"code\">FORMAT = SELECTEDVALUE ( 'Currency'[Format] )</pre><p>Measure1 doit s'afficher correctement dans les visuels, en <b>minimisant la duplication de logique</b>.</p><p class=\"ask\">Que devez-vous faire ?</p>",
+          en:"<p>You are designing semantic model <b>Model1</b>. Measure <b>Measure1</b> returns total sales. Table <b>Currency</b> has a <b>Format</b> column holding one format string per currency: <code class=\"inl\">$#,##0.00</code>, <code class=\"inl\">€#,##0.00</code> or <code class=\"inl\">¥#,##0.00</code>. In the report, Measure1 must appear with <b>two decimals and the selected currency's symbol</b>. You created:</p><pre class=\"code\">FORMAT = SELECTEDVALUE ( 'Currency'[Format] )</pre><p>Measure1 must display correctly in visuals while <b>minimising logic duplication</b>.</p><p class=\"ask\">What should you do?</p>"},
+    options:[
+      {k:"A", fr:"Créer pour Measure1 une chaîne de format dynamique qui référence la mesure FORMAT.", en:"Create a dynamic format string for Measure1 that references the FORMAT measure."},
+      {k:"B", fr:"Dans Model1, définir la catégorie de données de Measure1 à Country/Region.", en:"For Model1, set the data category of Measure1 to Country/Region."},
+      {k:"C", fr:"Dans Model1, définir le type de format de Measure1 à Currency.", en:"For Model1, set the format type of Measure1 to Currency."}
+    ],
+    answer:["A"],
+    explain:{fr:"<p>Une <b>chaîne de format dynamique</b> sur Measure1 est une expression DAX évaluée pour décider du format. En la faisant pointer vers la mesure <code class=\"inl\">[FORMAT]</code>, la logique de choix du format n'est écrite qu'une fois, et Measure1 reste un <b>nombre</b> : tri, totaux et graphiques continuent de fonctionner.</p><ul><li><b>Catégorie de données Country/Region</b> — sert à la cartographie ; elle ne formate rien.</li><li><b>Type de format Currency</b> — un format statique, avec un seul symbole pour toutes les devises.</li></ul><p class=\"note\">Le piège classique serait <code class=\"inl\">FORMAT([Measure1], [FORMAT])</code> dans une nouvelle mesure : elle renverrait du texte et dupliquerait la logique.</p>",
+      en:"<p>A <b>dynamic format string</b> on Measure1 is a DAX expression evaluated to pick the format. Pointing it to the <code class=\"inl\">[FORMAT]</code> measure keeps the format-selection logic in one place, and Measure1 stays a <b>number</b>: sorting, totals and charts keep working.</p><ul><li><b>Country/Region data category</b> — used for mapping; it formats nothing.</li><li><b>Currency format type</b> — a static format, with one symbol for every currency.</li></ul><p class=\"note\">The classic trap would be <code class=\"inl\">FORMAT([Measure1], [FORMAT])</code> in a new measure: it would return text and duplicate the logic.</p>"}
   }
   ]
 },
