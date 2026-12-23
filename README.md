@@ -18,7 +18,7 @@ Le site est entièrement statique, sans dépendance ni build. Les seules ressour
 
 ## Révision DP-600
 
-J'ai obtenu la certification **DP-600 (Microsoft Certified: Fabric Analytics Engineer Associate)** en décembre 2026. `index-revise.html` rassemble les 206 questions d'entraînement qui m'ont servi à la préparer, avec la correction de chaque option, en français et en anglais :
+J'ai obtenu la certification **DP-600 (Microsoft Certified: Fabric Analytics Engineer Associate)** en décembre 2026 ([voir le badge](https://learn.microsoft.com/api/credentials/share/fr-fr/nihelsiliti-0323/4BBD96CC4024609F?sharingId=1C0460FA1BC1FA43)). `index-revise.html` rassemble les 206 questions d'entraînement qui m'ont servi à la préparer, avec la correction de chaque option, en français et en anglais :
 
 | Test | Domaine | Questions |
 |---|---|---|
