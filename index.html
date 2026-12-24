@@ -1630,88 +1630,34 @@
       }
     }
 
-    /* ── Refonte sobre (déc. 2026) : moins d'effets, plus de texte ── */
-    :root { --mono: 'Barlow', sans-serif }
-    html:not(.light) body::before, body::after { display: none }
-    .eyebrow, .pulse, .cv-dot, .cv-arrow, .xp-left, .syl-num, .study-num { display: none !important }
-    .nav-brand { font-family: var(--head); font-size: 1.15rem; letter-spacing: 0; text-transform: none }
-    .navlink { font-family: var(--body); font-size: .92rem; letter-spacing: 0; text-transform: none }
-    .sec { margin-top: 3rem }
-    .sec-lbl { display: block; font-family: var(--head); font-size: 1.5rem; font-weight: 700; letter-spacing: 0;
+    .cv-cert-row .cv-dot { display: none }
+    /* Expériences et Formation : date à gauche, texte simple */
+    .sec-plain .sec-lbl { display: block; font-family: var(--head); font-size: 1.5rem; font-weight: 700; letter-spacing: 0;
       text-transform: none; color: var(--c-txt); margin-bottom: 1.1rem }
-    .sec-lbl::after { display: none }
-    .subtitle { font-size: 1rem; line-height: 1.7 }
-    .skill-tag { font-family: var(--body); font-size: .95rem; font-weight: 500; letter-spacing: 0; text-transform: none;
-      padding: 0; border: 0; border-radius: 0; background: none !important; color: var(--c-txt) !important;
-      text-decoration: underline !important; text-underline-offset: 4px;
-      text-decoration-color: color-mix(in srgb, currentColor 35%, transparent) !important }
-    .skill-tag:hover { text-decoration-color: currentColor !important }
-    span.skill-tag { text-decoration: none !important; color: var(--c-txt2) !important }
-    .skill-tag.cv-dl { padding: .55rem 1rem; border-radius: 6px; background: var(--c-pl) !important;
-      color: #06090f !important; text-decoration: none !important; font-weight: 600 }
-    .skills-line { font-size: 1rem; line-height: 1.8; color: var(--c-txt); max-width: 760px }
-    .xp-item { display: block; margin-bottom: 2rem }
-    .xp-item > div:last-child, .edu-item { display: grid; grid-template-columns: 150px 1fr; column-gap: 1.6rem }
-    .xp-item > div:last-child > *, .edu-item > * { grid-column: 2 }
-    .xp-item > div:last-child > .xp-date, .edu-item > .edu-dates { grid-column: 1; grid-row: 1 / span 6; padding-top: .2rem }
-    .xp-date, .edu-dates { font-size: .88rem; letter-spacing: 0; color: var(--c-muted) }
-    .xp-title, .edu-degree { font-size: 1.2rem }
-    .xp-company, .edu-school { font-family: var(--body); font-size: .92rem; font-weight: 600; color: var(--c-pl); margin: .15rem 0 .45rem }
-    .xp-desc, .edu-list li { font-size: .95rem; line-height: 1.65 }
-    .xp-tags { display: block; margin-top: .45rem; color: var(--c-muted) }
-    .xp-tag { border: 0 !important; padding: 0; border-radius: 0; font-size: .85rem; letter-spacing: 0 }
-    .xp-tag:not(:last-child)::after { content: ", " }
-    .edu-item { background: none; border: 0; border-radius: 0; padding: 0; margin-bottom: 1.8rem }
-    .edu-list { list-style: disc; padding-left: 1.1rem; margin-top: .2rem; gap: .2rem }
-    .edu-list li { padding-left: 0 }
-    .edu-list li::before { display: none }
-    .cv-cert-row { background: none !important; border: 0; border-bottom: 1px solid rgba(255, 255, 255, .08);
-      border-radius: 0; padding: .9rem 0 }
-    html.light .cv-cert-row { border-bottom-color: rgba(0, 0, 0, .1) }
-    .cv-cert-row:hover { transform: none; border-color: rgba(255, 255, 255, .08) }
-    .cv-cert-row:hover .cv-cert-name { text-decoration: underline; text-underline-offset: 4px }
-    .cv-cert-name { font-size: 1.05rem }
-    .cv-cert-sub { font-size: .88rem; letter-spacing: 0; color: var(--c-muted) }
-    .cv-badge { font-family: var(--body); font-size: .88rem; letter-spacing: 0; text-transform: none; background: none !important;
-      border: 0 !important; padding: 0; color: var(--c-muted) !important }
-    img { box-shadow: none !important }
-    .cert-page-hero::before, .pl-hero::before { display: none }
-    .cert-page-stamp, .badge-prog, .syl-tag, .chap-status { font-family: var(--body); letter-spacing: 0; text-transform: none;
-      background: none !important; border: 0 !important; padding: 0 }
-    .cert-page-stamp { font-size: .95rem; font-weight: 600 }
-    .cert-page-code, .info-card-lbl, .slbl, .chap-meta, .proj-cat, .proj-tag, .proj-link, footer, .ft-acc { letter-spacing: 0; text-transform: none }
-    .info-card-lbl, .slbl { font-size: .82rem }
-    .syl-tag { font-size: .85rem }
+    .sec-plain .sec-lbl::after { display: none }
+    .sec-plain .xp-left { display: none }
+    .sec-plain .xp-item { display: block; margin-bottom: 2rem }
+    .sec-plain .xp-item > div:last-child, .sec-plain .edu-item { display: grid; grid-template-columns: 150px 1fr; column-gap: 1.6rem }
+    .sec-plain .xp-item > div:last-child > *, .sec-plain .edu-item > * { grid-column: 2 }
+    .sec-plain .xp-item > div:last-child > .xp-date, .sec-plain .edu-item > .edu-dates { grid-column: 1; grid-row: 1 / span 6; padding-top: .2rem }
+    .sec-plain .xp-date, .sec-plain .edu-dates { font-family: var(--body); font-size: .88rem; letter-spacing: 0; color: var(--c-muted) }
+    .sec-plain .xp-title, .sec-plain .edu-degree { font-size: 1.2rem }
+    .sec-plain .xp-company, .sec-plain .edu-school { font-family: var(--body); font-size: .92rem; font-weight: 600; letter-spacing: 0;
+      color: var(--c-pl); margin: .15rem 0 .45rem }
+    .sec-plain .xp-desc, .sec-plain .edu-list li { font-size: .95rem; line-height: 1.65 }
+    .sec-plain .xp-tags { display: block; margin-top: .45rem; color: var(--c-muted) }
+    .sec-plain .xp-tag { font-family: var(--body); border: 0 !important; background: none !important; padding: 0; border-radius: 0;
+      font-size: .85rem; letter-spacing: 0; color: var(--c-muted) }
+    .sec-plain .xp-tag:not(:last-child)::after { content: ", " }
+    .sec-plain .edu-item { background: none; border: 0; border-radius: 0; padding: 0; margin-bottom: 1.8rem; box-shadow: none }
+    .sec-plain .edu-list { list-style: disc; padding-left: 1.1rem; margin-top: .2rem; gap: .2rem }
+    .sec-plain .edu-list li { padding-left: 0 }
+    .sec-plain .edu-list li::before { display: none }
     @media (max-width: 640px) {
-      .xp-item > div:last-child, .edu-item { grid-template-columns: 1fr }
-      .xp-item > div:last-child > .xp-date, .edu-item > .edu-dates { grid-column: 1; grid-row: auto }
-      .xp-item > div:last-child > *, .edu-item > * { grid-column: 1 }
+      .sec-plain .xp-item > div:last-child, .sec-plain .edu-item { grid-template-columns: 1fr }
+      .sec-plain .xp-item > div:last-child > *, .sec-plain .edu-item > * { grid-column: 1 }
+      .sec-plain .xp-item > div:last-child > .xp-date, .sec-plain .edu-item > .edu-dates { grid-row: auto }
     }
-
-    .proj-img, .proj-img-placeholder, .int-icon, .benev-icon, .benev-card::before, .badge-prog, .syl-dot { display: none !important }
-    .proj-card, .interest-card, .benev-card, .pl-hero, .cert-page-hero, .info-card, .syllabus-block {
-      background: none !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important }
-    .proj-card, .interest-card, .benev-card { border-top: 1px solid rgba(255, 255, 255, .1) !important; padding: 1rem 0 0 !important }
-    html.light .proj-card, html.light .interest-card, html.light .benev-card { border-top-color: rgba(0, 0, 0, .12) !important }
-    .proj-card:hover { transform: none !important }
-    .proj-body { padding: 0 !important }
-    .proj-tags { display: block; color: var(--c-muted) }
-    .proj-tag { border: 0 !important; background: none !important; padding: 0 !important; font-size: .85rem; color: var(--c-muted) }
-    .proj-tag:not(:last-child)::after { content: ", " }
-    .proj-link { border: 0 !important; background: none !important; padding: 0 !important; font-size: .92rem;
-      text-decoration: underline; text-underline-offset: 4px; margin-right: 1rem }
-    .pl-hero, .cert-page-hero { padding: 0 !important; margin-bottom: 1.5rem }
-    .info-grid { gap: 0 2rem }
-    .info-card { padding: 0 !important }
-    .syllabus-block { border-bottom: 1px solid rgba(255, 255, 255, .1) !important; margin-bottom: 0 !important }
-    html.light .syllabus-block { border-bottom-color: rgba(0, 0, 0, .12) !important }
-    .syl-header { padding-left: 0 !important; padding-right: 0 !important }
-    .syl-body { padding-left: 0 !important }
-    .syl-item { border: 0 !important; padding: .15rem 0 !important }
-    .cert-page-code { font-size: .95rem; color: var(--c-muted) }
-    a[title^="Voir le badge"] > span { font-family: var(--body) !important; letter-spacing: 0 !important; text-transform: none !important; font-size: .85rem !important }
-    .sval, .sval.g { color: var(--c-txt) }
-    footer { font-size: .85rem }
   </style>
 </head>
 
@@ -1720,7 +1666,7 @@
   <!-- ══ NAV ══ -->
   <nav class="topnav">
     <div class="wrap topnav-inner">
-      <span class="nav-brand" onclick="goPage('home')">Nihel Sliti</span>
+      <span class="nav-brand" onclick="goPage('home')">// nihel.sliti</span>
       <div class="nav-links">
         <button class="navlink" id="nav-home" onclick="goPage('home')">CV</button>
         <button class="navlink" id="nav-dp600" onclick="goPage('dp600')">DP-600</button>
@@ -1750,14 +1696,15 @@
       <header style="padding:2.5rem 0 1.8rem;border-bottom:1px solid var(--c-border)">
         <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:2rem;flex-wrap:wrap">
           <div style="flex:1;min-width:260px">
+            <div class="eyebrow">// data engineer · data analyst</div>
             <h1>Nihel <span class="accent">Sliti</span></h1>
             <p class="subtitle" style="max-width:600px;line-height:1.75"><span class="fr">Ingénieure Data spécialisée
                 dans la conception, l’automatisation et l’optimisation de pipelines de données et d’architectures Cloud
                 (GCP, Azure). Solide maîtrise de la Modern Data Stack et des pratiques CI/CD / MLOps. En quête de
-                nouveaux défis, je recherche un poste de Data Engineer.</span><span class="en">Data Engineer specialised
+                nouveaux défis, je recherche un poste de Data Engineer ou de Data Analyst.</span><span class="en">Data Engineer specialised
                 in designing, automating and optimising data pipelines and cloud architectures (GCP, Azure). Strong
                 command of the Modern Data Stack and CI/CD / MLOps practices. Looking for new challenges, I am seeking a
-                Data Engineer position.</span></p>
+                Data Engineer or Data Analyst position.</span></p>
             <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.1rem">
               <!-- CV PDF : dépose ton fichier à la racine du site sous ce nom exact -->
               <a href="CV-Nihel-Sliti.pdf" download class="skill-tag cv-dl" style="text-decoration:none"><svg
@@ -1802,7 +1749,9 @@
               title="Ma chaîne YouTube · My YouTube channel"
               style="display:flex;flex-direction:column;align-items:center;gap:.5rem;text-decoration:none;flex-shrink:0">
               <img src="nihel.jpeg" alt="Nihel Sliti"
-                style="width:132px;height:132px;border-radius:50%;object-fit:cover">
+                style="width:120px;height:120px;border-radius:50%;border:2px solid rgba(222, 145, 3, 0.911);box-shadow:0 0 16px rgba(222, 145, 3, 0.911);transition:transform .2s,box-shadow .2s"
+                onmouseover="this.style.transform='scale(1.06)';this.style.boxShadow='0 0 24px rgba(16,185,129,.4)'"
+                onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 0 16px rgba(16,185,129,.2)'">
 
             </a>
           </div>
@@ -1813,12 +1762,29 @@
       <div class="sec">
         <div class="sec-lbl"><span class="fr">Compétences techniques</span><span class="en">Technical skills</span>
         </div>
-        <p class="skills-line">Python, SQL, Power BI, GCP, Azure, Microsoft Fabric, AI / ML, MLflow, NLP, ETL / Pipelines, CI/CD, Flutter, BigQuery, Airflow, dbt, Big Data.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:.45rem">
+          <span class="skill-tag sk-viz">Python</span>
+          <span class="skill-tag sk-viz">SQL</span>
+          <span class="skill-tag sk-viz">Power BI</span>
+          <span class="skill-tag sk-viz">GCP</span>
+          <span class="skill-tag sk-viz">Azure</span>
+          <span class="skill-tag sk-viz">Microsoft Fabric</span>
+          <span class="skill-tag sk-viz">AI / ML</span>
+          <span class="skill-tag sk-viz">MLflow</span>
+          <span class="skill-tag sk-viz">NLP</span>
+          <span class="skill-tag sk-viz">ETL / Pipelines</span>
+          <span class="skill-tag sk-viz">CI/CD</span>
+          <span class="skill-tag sk-viz">Flutter</span>
+          <span class="skill-tag sk-viz">BigQuery</span>
+          <span class="skill-tag sk-viz">Airflow</span>
+          <span class="skill-tag sk-viz">dbt</span>
+          <span class="skill-tag sk-viz">Big Data</span>
+        </div>
       </div>
 
 
       <!-- EXPÉRIENCES -->
-      <div class="sec">
+      <div class="sec sec-plain">
         <div class="sec-lbl"><span class="fr">Expériences professionnelles</span><span class="en">Professional
             experience</span></div>
 
@@ -1828,19 +1794,21 @@
             <div class="xp-line"></div>
           </div>
           <div>
-            <div class="xp-date"><span class="fr">Sept 2025 – Présent</span><span class="en">Sept 2025 – Present</span>
+            <div class="xp-date"><span class="fr">Sept 2025 – Déc 2026</span><span class="en">Sept 2025 – Dec 2026</span>
             </div>
-            <div class="xp-title"><span class="fr">Ingénieure Data &amp; Automatisation Logiciel</span><span
-                class="en">Software Development &amp; Automation Engineer</span></div>
-            <div class="xp-company">Orange · Nantes, France</div>
-            <div class="xp-desc"><span class="fr">Développement de la chaîne CI/CD d'un projet d'automatisation réseau.
-                Conception et mise en œuvre de use cases IA/ML innovants. Développement de fonctions d'orchestration et
-                Python pour optimiser le réseau mobile.</span><span class="en">Building the CI/CD chain of a network
-                automation project. Designing and delivering innovative AI/ML use cases. Developing orchestration and
-                Python functions to optimise the mobile network.</span></div>
-            <div class="xp-tags"><span class="xp-tag">Python</span><span class="xp-tag">CI/CD</span><span
-                class="xp-tag">ML</span><span class="xp-tag">Orchestration</span><span class="xp-tag"><span
-                  class="fr">Réseau mobile</span><span class="en">Mobile network</span></span></div>
+            <div class="xp-title"><span class="fr">Ingénieure Data &amp; Automatisation Logiciel (alternance)</span><span
+                class="en">Data &amp; Software Automation Engineer (work-study)</span></div>
+            <div class="xp-company">Orange France · Nantes</div>
+            <div class="xp-desc">
+              <ul class="edu-list" style="margin-top:0">
+                <li><span class="fr">Pipeline KPI réseau GCP / BigQuery : fiabilité des données +20 %, temps de traitement −35 %. Chaîne ETL en Python (sources réseau hétérogènes, nettoyage, chargement BigQuery), contrôles qualité automatisés, restitution Power BI.</span><span class="en">Network KPI pipeline on GCP / BigQuery: data reliability +20%, processing time −35%. Python ETL chain (heterogeneous network sources, cleaning, BigQuery loading), automated quality checks, Power BI reporting.</span></li>
+                <li><span class="fr">Industrialisation des tests : déploiement −30 %, erreurs en production −25 %. Intégration Python Jira/Xray + GitLab CI/CD, tests pytest/unittest, revues de merge requests.</span><span class="en">Test industrialisation: deployment time −30%, production errors −25%. Python integration of Jira/Xray + GitLab CI/CD, pytest/unittest tests, merge request reviews.</span></li>
+                <li><span class="fr">Data science réseau : 15 % de sites dégradés identifiés par clustering K-means sur 34 000 cellules 4G ; modèle de classification entraîné et intégré.</span><span class="en">Network data science: 15% of degraded sites identified by K-means clustering on 34,000 4G cells; classification model trained and integrated.</span></li>
+              </ul>
+            </div>
+            <div class="xp-tags"><span class="xp-tag">GCP</span><span class="xp-tag">BigQuery</span><span
+                class="xp-tag">Python</span><span class="xp-tag">ETL</span><span class="xp-tag">Power BI</span><span
+                class="xp-tag">GitLab CI/CD</span><span class="xp-tag">pytest</span><span class="xp-tag">K-means</span></div>
           </div>
         </div>
 
@@ -1968,13 +1936,13 @@
       </div>
 
       <!-- FORMATION -->
-      <div class="sec">
+      <div class="sec sec-plain">
         <div class="sec-lbl"><span class="fr">Formation</span><span class="en">Education</span></div>
         <div class="edu-item">
           <div class="edu-degree"><span class="fr">Master Data Engineer</span><span class="en">Master's in Data
               Engineering</span></div>
           <div class="edu-school">DSP Digital School of Paris · Paris</div>
-          <div class="edu-dates"><span class="fr">Sept 2025 – Présent</span><span class="en">Sept 2025 – Present</span>
+          <div class="edu-dates"><span class="fr">Sept 2025 – Déc 2026</span><span class="en">Sept 2025 – Dec 2026</span>
           </div>
           <ul class="edu-list">
             <li><span class="fr">Master en alternance orienté Data Engineering : conception et automatisation de
@@ -1987,8 +1955,8 @@
             <li><span class="fr">Projets : construction de flux data de bout en bout (ingestion, transformation,
                 exposition pour l'analyse et la BI).</span><span class="en">Projects: building end-to-end data flows
                 (ingestion, transformation, serving for analytics and BI).</span></li>
-            <li><span class="fr">Diplôme en cours — obtention prévue : décembre 2026.</span><span class="en">Degree in
-                progress — expected December 2026.</span></li>
+            <li><span class="fr">Diplôme obtenu — soutenance notée 19/20.</span><span class="en">Degree completed —
+                defence graded 19/20.</span></li>
           </ul>
         </div>
         <div class="edu-item">
@@ -2050,8 +2018,8 @@
               <div class="cv-cert-name">PCAP-31-03 — Python Associate Programmer</div>
               <div class="cv-cert-sub">Python Institute</div>
             </div>
-            <span class="cv-badge done"><span class="fr">Certifié</span><span class="en">Certified
-               </span></span><span class="cv-arrow">→</span>
+            <span class="cv-badge done"><span class="fr">Certifié ✓</span><span class="en">Certified
+                ✓</span></span><span class="cv-arrow">→</span>
           </div>
           <div class="cv-cert-row" onclick="goPage('ai900')">
             <div class="cv-dot done"></div>
@@ -2059,8 +2027,8 @@
               <div class="cv-cert-name">AI-900 — Azure AI Fundamentals</div>
               <div class="cv-cert-sub">Microsoft Azure</div>
             </div>
-            <span class="cv-badge done"><span class="fr">Certifié</span><span class="en">Certified
-               </span></span><span class="cv-arrow">→</span>
+            <span class="cv-badge done"><span class="fr">Certifié ✓</span><span class="en">Certified
+                ✓</span></span><span class="cv-arrow">→</span>
           </div>
           <div class="cv-cert-row" onclick="goPage('dp600')">
             <div class="cv-dot done" id="dp600Dot"></div>
@@ -2068,8 +2036,8 @@
               <div class="cv-cert-name">DP-600 — Fabric Analytics Engineer</div>
               <div class="cv-cert-sub" id="dp600Sub">Microsoft Fabric · Associate</div>
             </div>
-            <span class="cv-badge done" id="dp600CvBadge"><span class="fr">Certifié</span><span
-                class="en">Certified</span></span><span class="cv-arrow">→</span>
+            <span class="cv-badge done" id="dp600CvBadge"><span class="fr">Certifié ✓</span><span
+                class="en">Certified ✓</span></span><span class="cv-arrow">→</span>
           </div>
         </div>
       </div>
@@ -2089,12 +2057,13 @@
               </div>
             </div>
           </div>
-          <span class="cv-badge prog"><span class="fr">Voir la page</span><span class="en">See the page</span></span>
+          <span class="cv-badge prog"><span class="fr">Voir tout</span><span class="en">See all</span></span>
+          <span class="cv-arrow">→</span>
         </div>
       </div>
 
     </div><!-- /wrap -->
-    <footer class="wrap"><span>Nihel Sliti · Data Engineer · <span class="ft-acc ft-year">2026</span></span><span
+    <footer class="wrap"><span>// nihel-sliti · data engineer <span class="ft-acc ft-year">2026</span></span><span
         id="lastUpdate"></span></footer>
   </div><!-- /page-home -->
 
@@ -2116,12 +2085,12 @@
 
       <!-- CHALLENGES & RÉCOMPENSES -->
       <div class="sec">
-        <div class="sec-lbl"><span class="fr">Challenges &amp; Récompenses</span><span class="en">Challenges &amp;
+        <div class="sec-lbl"><span class="fr">🏆 Challenges &amp; Récompenses</span><span class="en">🏆 Challenges &amp;
             Awards</span></div>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem">
 
           <div class="proj-card">
-            <div class="proj-img-placeholder"></div>
+            <div class="proj-img-placeholder">🏆</div>
             <div class="proj-body">
               <div class="proj-cat"><span class="fr">Mai 2023 · Paris, France</span><span class="en">May 2023 · Paris,
                   France</span></div>
@@ -2139,14 +2108,14 @@
                   rel="noopener" class="proj-link gh"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
                     <path fill="currentColor"
                       d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                  </svg><span class="fr">Voir le post</span><span class="en">View post</span></a>
-                <a href="https://www.changenow.world/" target="_blank" class="proj-link live">ChangeNOW</a>
+                  </svg><span class="fr">Voir le post</span><span class="en">View post</span> ↗</a>
+                <a href="https://www.changenow.world/" target="_blank" class="proj-link live">🌐 ChangeNOW ↗</a>
               </div>
             </div>
           </div>
 
           <div class="proj-card">
-            <div class="proj-img-placeholder"></div>
+            <div class="proj-img-placeholder">💧</div>
             <div class="proj-body">
               <div class="proj-cat"><span class="fr">Mars – Mai 2023 · Tunisie / France</span><span class="en">Mar – May
                   2023 · Tunisia / France</span></div>
@@ -2165,7 +2134,7 @@
                   rel="noopener" class="proj-link gh"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
                     <path fill="currentColor"
                       d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                  </svg><span class="fr">Voir le post</span><span class="en">View post</span></a>
+                  </svg><span class="fr">Voir le post</span><span class="en">View post</span> ↗</a>
               </div>
             </div>
           </div>
@@ -2175,12 +2144,12 @@
 
       <!-- PROJETS TECHNIQUES -->
       <div class="sec">
-        <div class="sec-lbl"><span class="fr">Projets techniques</span><span class="en">Technical projects</span>
+        <div class="sec-lbl"><span class="fr">💻 Projets techniques</span><span class="en">💻 Technical projects</span>
         </div>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem">
 
           <div class="proj-card">
-            <div class="proj-img-placeholder"></div>
+            <div class="proj-img-placeholder">📱</div>
             <div class="proj-body">
               <div class="proj-cat"><span class="fr">Orange Innovation · Mars – Août 2025</span><span class="en">Orange
                   Innovation · Mar – Aug 2025</span></div>
@@ -2195,14 +2164,14 @@
                   class="proj-tag">NLP</span><span class="proj-tag">ML</span><span class="proj-tag">WhatsApp API</span>
               </div>
               <div class="proj-links">
-                <span style="font-family:var(--mono);font-size:.65rem;color:var(--c-muted)"><span class="fr">Projet
-                    confidentiel Orange</span><span class="en">Confidential Orange project</span></span>
+                <span style="font-family:var(--mono);font-size:.65rem;color:var(--c-muted)"><span class="fr">// projet
+                    confidentiel Orange</span><span class="en">// confidential Orange project</span></span>
               </div>
             </div>
           </div>
 
           <div class="proj-card">
-            <div class="proj-img-placeholder"></div>
+            <div class="proj-img-placeholder">🔥</div>
             <div class="proj-body">
               <div class="proj-cat"><span class="fr">IRESA · Mars – Juin 2022</span><span class="en">IRESA · Mar – June
                   2022</span></div>
@@ -2220,7 +2189,7 @@
           </div>
 
           <div class="proj-card">
-            <div class="proj-img-placeholder"></div>
+            <div class="proj-img-placeholder">⚡</div>
             <div class="proj-body">
               <div class="proj-cat"><span class="fr">STEG · Août – Sept 2021</span><span class="en">STEG · Aug – Sept
                   2021</span></div>
@@ -2245,7 +2214,6 @@
         <div class="sec-lbl"><span class="fr">Centres d'intérêt</span><span class="en">Interests</span></div>
         <div class="interest-grid">
           <div class="interest-card">
-            <div class="int-icon"></div>
             <div class="int-title"><span class="fr">IA Générative &amp; LLM</span><span class="en">Generative AI &amp;
                 LLMs</span></div>
             <div class="int-desc"><span class="fr">Veille active sur GPT, Claude, Azure OpenAI. Expérimentation RAG,
@@ -2254,14 +2222,12 @@
                 production with Azure ML.</span></div>
           </div>
           <div class="interest-card">
-            <div class="int-icon"></div>
             <div class="int-title">Data Visualisation</div>
             <div class="int-desc"><span class="fr">Storytelling avec les données, tableaux de bord Power BI
                 décisionnels, rapports interactifs et DAX avancé.</span><span class="en">Data storytelling,
                 decision-making Power BI dashboards, interactive reports and advanced DAX.</span></div>
           </div>
           <div class="interest-card">
-            <div class="int-icon"></div>
             <div class="int-title">Tech for Good</div>
             <div class="int-desc"><span class="fr">Solutions mobiles pour marchés émergents (Sénégal), projets IoT
                 environnementaux, innovation à impact social et durable.</span><span class="en">Mobile solutions for
@@ -2269,7 +2235,6 @@
                 impact.</span></div>
           </div>
           <div class="interest-card">
-            <div class="int-icon"></div>
             <div class="int-title"><span class="fr">Mentorat &amp; Pédagogie</span><span class="en">Mentoring &amp;
                 Teaching</span></div>
             <div class="int-desc"><span class="fr">Formatrice Python et Data Science chez GoMyCode (1 an 2 mois) et
@@ -2277,14 +2242,12 @@
                 at GoMyCode (1 yr 2 mos) and TEK-UP. Learner progress rate &gt;80%.</span></div>
           </div>
           <div class="interest-card">
-            <div class="int-icon"></div>
             <div class="int-title">Cloud & MLOps</div>
             <div class="int-desc"><span class="fr">Pipelines CI/CD, MLflow, déploiement ML sur Azure. Certifiée
                 DP-600 Fabric Analytics Engineer.</span><span class="en">CI/CD pipelines, MLflow, ML deployment on Azure.
                 DP-600 Fabric Analytics Engineer certified.</span></div>
           </div>
           <div class="interest-card">
-            <div class="int-icon"></div>
             <div class="int-title"><span class="fr">Musique &amp; Créativité</span><span class="en">Music &amp;
                 Creativity</span></div>
             <div class="int-desc"><span class="fr">Équilibre entre rigueur technique et expression créative. La musique
@@ -2296,9 +2259,9 @@
 
       <!-- BÉNÉVOLAT -->
       <div class="sec">
-        <div class="sec-lbl"><span class="fr">Bénévolat</span><span class="en">Volunteering</span></div>
+        <div class="sec-lbl"><span class="fr">🩺 Bénévolat</span><span class="en">🩺 Volunteering</span></div>
         <div class="benev-card">
-          <div class="benev-icon"></div>
+          <div class="benev-icon">🩺</div>
           <div class="benev-title"><span class="fr">Bénévole — Secourisme &amp; Aide humanitaire</span><span
               class="en">Volunteer — First Aid &amp; Humanitarian Relief</span></div>
           <div class="benev-org"><span class="fr">Croissant Rouge Tunisien</span><span class="en">Tunisian Red
@@ -2321,8 +2284,8 @@
       </div>
 
     </div><!-- /wrap -->
-    <footer class="wrap"><span><span class="fr">Nihel Sliti · projets &amp; intérêts</span><span class="en">
-          Nihel Sliti · projects &amp; interests</span> <span class="ft-acc ft-year">2026</span></span>
+    <footer class="wrap"><span><span class="fr">// nihel-sliti · projets &amp; intérêts</span><span class="en">//
+          nihel-sliti · projects &amp; interests</span> <span class="ft-acc ft-year">2026</span></span>
   </div><!-- /page-interests -->
 
 
@@ -2330,7 +2293,7 @@
 
   <!-- ══════════════════════════════════════════
      PAGE DP-600
-     Pour mettre à jour : changer DP600_PROGRESS dans le script en bas du fichier (0 à 100)
+     → Pour mettre à jour : changer DP600_PROGRESS dans le script en bas du fichier (0 à 100)
 ══════════════════════════════════════════ -->
   <div class="page" id="page-dp600">
     <div class="wrap" style="padding-top:2rem">
@@ -2338,17 +2301,18 @@
       <div class="cert-page-hero">
         <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:1.5rem;flex-wrap:wrap">
           <div>
-            <div class="cert-page-stamp"><span class="fr">Certifiée</span><span class="en">Certified</span></div>
-            <div class="cert-page-code">DP-600 · Microsoft Fabric</div>
+            <div class="cert-page-stamp"><span class="fr">✓ Certifiée</span><span class="en">✓ Certified</span></div>
+            <div class="cert-page-code">DP-600 · MICROSOFT FABRIC</div>
             <div class="cert-page-name">Fabric Analytics<br>Engineer Associate</div>
             <div class="cert-page-issuer"><span class="fr">Microsoft · Implémenter des solutions d'analytique avec
                 Microsoft Fabric</span><span class="en">Microsoft · Implementing analytics solutions using Microsoft
                 Fabric</span></div>
             <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem">
               <a href="#dp600Study" class="skill-tag sk-viz" style="text-decoration:none"
-                onclick="event.preventDefault();document.getElementById('dp600Study').scrollIntoView({behavior:'smooth'})">                Study with me</a>
+                onclick="event.preventDefault();document.getElementById('dp600Study').scrollIntoView({behavior:'smooth'})">📚
+                Study with me ↓</a>
               <a href="index-revise.html" target="_blank" class="skill-tag sk-data" style="text-decoration:none">206
-                questions</a>
+                questions ↗</a>
             </div>
           </div>
           <a href="https://learn.microsoft.com/api/credentials/share/fr-fr/nihelsiliti-0323/4BBD96CC4024609F?sharingId=1C0460FA1BC1FA43" target="_blank" title="Voir le badge Microsoft Learn"
@@ -2361,7 +2325,7 @@
               onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 0 16px rgba(16,185,129,.2)'">
             <span
               style="font-family:var(--mono);font-size:.65rem;color:var(--c-done);letter-spacing:1px;text-transform:uppercase"><span
-                class="fr">Voir le badge</span><span class="en">View badge</span></span>
+                class="fr">Voir le badge ↗</span><span class="en">View badge ↗</span></span>
           </a>
         </div>
       </div>
@@ -2389,7 +2353,7 @@
           covered</span></div>
       <div class="syllabus-block open">
         <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">01</span><span class="syl-title"><span class="fr">Sécurité et gouvernance</span><span class="en">Security and governance</span></span><span
-            class="syl-tag"><span class="fr">Maîtrisé</span><span class="en">Mastered</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
             class="syl-chevron">▶</span>
         </div>
         <div class="syl-body">
@@ -2410,7 +2374,7 @@
       </div>
       <div class="syllabus-block">
         <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">02</span><span class="syl-title"><span class="fr">Cycle de vie du développement analytique</span><span class="en">Analytics development lifecycle</span></span><span
-            class="syl-tag"><span class="fr">Maîtrisé</span><span class="en">Mastered</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
             class="syl-chevron">▶</span>
         </div>
         <div class="syl-body">
@@ -2437,7 +2401,7 @@
       </div>
       <div class="syllabus-block">
         <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">03</span><span class="syl-title"><span class="fr">Obtenir des données</span><span class="en">Get data</span></span><span
-            class="syl-tag"><span class="fr">Maîtrisé</span><span class="en">Mastered</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
             class="syl-chevron">▶</span>
         </div>
         <div class="syl-body">
@@ -2461,7 +2425,7 @@
       </div>
       <div class="syllabus-block">
         <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">04</span><span class="syl-title"><span class="fr">Transformer les données</span><span class="en">Transform data</span></span><span
-            class="syl-tag"><span class="fr">Maîtrisé</span><span class="en">Mastered</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
             class="syl-chevron">▶</span>
         </div>
         <div class="syl-body">
@@ -2485,7 +2449,7 @@
       </div>
       <div class="syllabus-block">
         <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">05</span><span class="syl-title"><span class="fr">Interroger et analyser — SQL · KQL · DAX</span><span class="en">Query and analyse — SQL · KQL · DAX</span></span><span
-            class="syl-tag"><span class="fr">Maîtrisé</span><span class="en">Mastered</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
             class="syl-chevron">▶</span>
         </div>
         <div class="syl-body">
@@ -2506,7 +2470,7 @@
       </div>
       <div class="syllabus-block">
         <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">06</span><span class="syl-title"><span class="fr">Concevoir et construire des modèles sémantiques</span><span class="en">Design and build semantic models</span></span><span
-            class="syl-tag"><span class="fr">Maîtrisé</span><span class="en">Mastered</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
             class="syl-chevron">▶</span>
         </div>
         <div class="syl-body">
@@ -2533,7 +2497,7 @@
       </div>
       <div class="syllabus-block">
         <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">07</span><span class="syl-title"><span class="fr">Optimiser les modèles à l'échelle de l'entreprise</span><span class="en">Optimise enterprise-scale semantic models</span></span><span
-            class="syl-tag"><span class="fr">Maîtrisé</span><span class="en">Mastered</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
             class="syl-chevron">▶</span>
         </div>
         <div class="syl-body">
@@ -2558,6 +2522,7 @@
 
       <!-- ══ STUDY WITH ME ══ -->
       <div class="sec" id="dp600Study">
+        <div class="sec-lbl">📚 Study with me</div>
         <div class="pl-hero">
           <div class="badge-prog"><span class="pulse"></span><span class="fr">Mon support de révision · FR /
               EN</span><span class="en">My revision material · FR / EN</span></div>
@@ -2593,7 +2558,7 @@
                 <div class="cv-cert-sub"><span class="fr">Test 1 · gouvernance, sécurité, cycle de vie</span><span
                     class="en">Test 1 · governance, security, lifecycle</span></div>
               </div>
-              <span class="cv-badge prog">47 q</span><span class="cv-arrow"></span>
+              <span class="cv-badge prog">47 q</span><span class="cv-arrow">↗</span>
             </a>
             <a class="cv-cert-row study-row" href="index-revise.html#d2" target="_blank">
               <span class="study-num">02</span>
@@ -2604,7 +2569,7 @@
                     transformation</span><span class="en">Test 2 · lakehouse, warehouse, ingestion,
                     transformation</span></div>
               </div>
-              <span class="cv-badge prog">82 q</span><span class="cv-arrow"></span>
+              <span class="cv-badge prog">82 q</span><span class="cv-arrow">↗</span>
             </a>
             <a class="cv-cert-row study-row" href="index-revise.html#d3" target="_blank">
               <span class="study-num">03</span>
@@ -2614,7 +2579,7 @@
                 <div class="cv-cert-sub"><span class="fr">Test 3 · modélisation, DAX, Direct Lake,
                     performances</span><span class="en">Test 3 · modelling, DAX, Direct Lake, performance</span></div>
               </div>
-              <span class="cv-badge prog">39 q</span><span class="cv-arrow"></span>
+              <span class="cv-badge prog">39 q</span><span class="cv-arrow">↗</span>
             </a>
             <a class="cv-cert-row study-row" href="index-revise.html#d4" target="_blank">
               <span class="study-num">04</span>
@@ -2624,7 +2589,7 @@
                 <div class="cv-cert-sub"><span class="fr">Test 4 · SQL, KQL, requêtes visuelles</span><span
                     class="en">Test 4 · SQL, KQL, visual queries</span></div>
               </div>
-              <span class="cv-badge prog">19 q</span><span class="cv-arrow"></span>
+              <span class="cv-badge prog">19 q</span><span class="cv-arrow">↗</span>
             </a>
             <a class="cv-cert-row study-row" href="index-revise.html#cas" target="_blank">
               <span class="study-num">★</span>
@@ -2634,14 +2599,14 @@
                 <div class="cv-cert-sub"><span class="fr">Les questions regroupées par dossier, comme le jour de
                     l'examen</span><span class="en">Questions grouped by dossier, just like on exam day</span></div>
               </div>
-              <span class="cv-badge done">19 q</span><span class="cv-arrow"></span>
+              <span class="cv-badge done">19 q</span><span class="cv-arrow">↗</span>
             </a>
           </div>
 
           <div class="sec-lbl" style="margin-top:1.6rem"><span class="fr">Fiche réflexes — à relire la
               veille</span><span class="en">Trigger sheet — re-read the night before</span></div>
           <a class="cv-cert-row study-row" href="reflexes.html" target="_blank">
-            <span class="study-num"></span>
+            <span class="study-num">⚡</span>
             <div style="flex:1;min-width:0">
               <div class="cv-cert-name"><span class="fr">Réflexes DP-600</span><span class="en">DP-600 Triggers</span>
               </div>
@@ -2650,14 +2615,14 @@
               </div>
             </div>
             <span class="cv-badge done"><span class="fr">Fiche</span><span class="en">Sheet</span></span><span
-              class="cv-arrow"></span>
+              class="cv-arrow">↗</span>
           </a>
         </div>
       </div>
 
     </div><!-- /wrap -->
-    <footer class="wrap"><span>DP-600 · Fabric Analytics Engineer · <span class="ft-acc" id="dp600Foot"><span
-            class="fr">certifiée</span><span class="en">certified</span></span></span>
+    <footer class="wrap"><span>// dp-600 · fabric analytics engineer <span class="ft-acc" id="dp600Foot"><span
+            class="fr">✓ certifiée</span><span class="en">✓ certified</span></span></span>
     </footer>
   </div><!-- /page-dp600 -->
 
@@ -2672,8 +2637,8 @@
       <div class="cert-page-hero">
         <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:1.5rem;flex-wrap:wrap">
           <div>
-            <div class="cert-page-stamp"><span class="fr">Certifié</span><span class="en">Certified</span></div>
-            <div class="cert-page-code">PCAP-31-03 · Python Institute</div>
+            <div class="cert-page-stamp"><span class="fr">✓ Certifié</span><span class="en">✓ Certified</span></div>
+            <div class="cert-page-code">PCAP-31-03 · PYTHON INSTITUTE</div>
             <div class="cert-page-name">Python Certified<br>Associate Programmer</div>
             <div class="cert-page-issuer"><span class="fr">Python Institute · Fondations de la programmation
                 Python</span><span class="en">Python Institute · Python programming fundamentals</span></div>
@@ -2687,7 +2652,7 @@
               onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 0 16px rgba(16,185,129,.2)'">
             <span
               style="font-family:var(--mono);font-size:.65rem;color:var(--c-done);letter-spacing:1px;text-transform:uppercase"><span
-                class="fr">Voir le badge</span><span class="en">View badge</span></span>
+                class="fr">Voir le badge ↗</span><span class="en">View badge ↗</span></span>
           </a>
         </div>
 
@@ -2717,7 +2682,7 @@
       <div class="syllabus-block open">
         <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">01</span><span class="syl-title"><span
               class="fr">Les bases du langage Python</span><span class="en">Python language basics</span></span><span
-            class="syl-tag"><span class="fr">Maîtrisé</span><span class="en">Mastered</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
             class="syl-chevron">▶</span>
         </div>
         <div class="syl-body">
@@ -2742,7 +2707,7 @@
       <div class="syllabus-block">
         <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">02</span><span class="syl-title"><span
               class="fr">Structures de données</span><span class="en">Data structures</span></span><span
-            class="syl-tag"><span class="fr">Maîtrisé</span><span class="en">Mastered</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
             class="syl-chevron">▶</span></div>
         <div class="syl-body">
           <div class="syl-item">
@@ -2762,7 +2727,7 @@
       <div class="syllabus-block">
         <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">03</span><span class="syl-title"><span
               class="fr">Fonctions et modules</span><span class="en">Functions and modules</span></span><span
-            class="syl-tag"><span class="fr">Maîtrisé</span><span class="en">Mastered</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
             class="syl-chevron">▶</span></div>
         <div class="syl-body">
           <div class="syl-item">
@@ -2785,7 +2750,7 @@
       <div class="syllabus-block">
         <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">04</span><span class="syl-title"><span
               class="fr">Programmation orientée objet</span><span class="en">Object-oriented
-              programming</span></span><span class="syl-tag"><span class="fr">Maîtrisé</span><span class="en">
+              programming</span></span><span class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓
               Mastered</span></span><span class="syl-chevron">▶</span></div>
         <div class="syl-body">
           <div class="syl-item">
@@ -2805,7 +2770,7 @@
       <div class="syllabus-block">
         <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">05</span><span class="syl-title"><span
               class="fr">Gestion des exceptions et fichiers</span><span class="en">Exceptions and file
-              handling</span></span><span class="syl-tag"><span class="fr">Maîtrisé</span><span class="en">
+              handling</span></span><span class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓
               Mastered</span></span><span class="syl-chevron">▶</span>
         </div>
         <div class="syl-body">
@@ -2824,8 +2789,8 @@
       </div>
 
     </div><!-- /wrap -->
-    <footer class="wrap"><span>PCAP · Python Institute · <span class="ft-acc"><span class="fr">certifié</span><span
-            class="en">certified</span></span></span>
+    <footer class="wrap"><span>// pcap · python institute <span class="ft-acc"><span class="fr">✓ certifié</span><span
+            class="en">✓ certified</span></span></span>
   </div><!-- /page-pcap -->
 
 
@@ -2838,8 +2803,8 @@
       <div class="cert-page-hero" style="border-color:rgba(0,168,232,0.25)">
         <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:1.5rem;flex-wrap:wrap">
           <div>
-            <div class="cert-page-stamp"><span class="fr">Certifié</span><span class="en">Certified</span></div>
-            <div class="cert-page-code">AI-900 · Microsoft Azure</div>
+            <div class="cert-page-stamp"><span class="fr">✓ Certifié</span><span class="en">✓ Certified</span></div>
+            <div class="cert-page-code">AI-900 · MICROSOFT AZURE</div>
             <div class="cert-page-name">Azure AI<br>Fundamentals</div>
             <div class="cert-page-issuer"><span class="fr">Microsoft · Fondamentaux de l'intelligence artificielle sur
                 Azure</span><span class="en">Microsoft · Artificial intelligence fundamentals on Azure</span></div>
@@ -2855,7 +2820,7 @@
               onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 0 16px rgba(0,168,232,.2)'">
             <span
               style="font-family:var(--mono);font-size:.65rem;color:#00a8e8;letter-spacing:1px;text-transform:uppercase"><span
-                class="fr">Voir le badge</span><span class="en">View badge</span></span>
+                class="fr">Voir le badge ↗</span><span class="en">View badge ↗</span></span>
           </a>
         </div>
       </div>
@@ -2884,7 +2849,7 @@
       <div class="syllabus-block open">
         <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">01</span><span class="syl-title"><span
               class="fr">Concepts de l'IA</span><span class="en">AI concepts</span></span><span class="syl-tag"><span
-              class="fr">Maîtrisé</span><span class="en">Mastered</span></span><span class="syl-chevron">▶</span>
+              class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span class="syl-chevron">▶</span>
         </div>
         <div class="syl-body">
           <div class="syl-item">
@@ -2904,7 +2869,7 @@
       <div class="syllabus-block">
         <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">02</span><span class="syl-title"><span
               class="fr">Machine Learning sur Azure</span><span class="en">Machine Learning on Azure</span></span><span
-            class="syl-tag"><span class="fr">Maîtrisé</span><span class="en">Mastered</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
             class="syl-chevron">▶</span></div>
         <div class="syl-body">
           <div class="syl-item">
@@ -2923,7 +2888,7 @@
       <div class="syllabus-block">
         <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">03</span><span class="syl-title"><span
               class="fr">Vision par ordinateur</span><span class="en">Computer vision</span></span><span
-            class="syl-tag"><span class="fr">Maîtrisé</span><span class="en">Mastered</span></span><span
+            class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓ Mastered</span></span><span
             class="syl-chevron">▶</span></div>
         <div class="syl-body">
           <div class="syl-item">
@@ -2943,7 +2908,7 @@
       <div class="syllabus-block">
         <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">04</span><span class="syl-title"><span
               class="fr">Traitement du langage naturel (NLP)</span><span class="en">Natural language processing
-              (NLP)</span></span><span class="syl-tag"><span class="fr">Maîtrisé</span><span class="en">
+              (NLP)</span></span><span class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓
               Mastered</span></span><span class="syl-chevron">▶</span></div>
         <div class="syl-body">
           <div class="syl-item">
@@ -2963,7 +2928,7 @@
       <div class="syllabus-block">
         <div class="syl-header" onclick="toggleSyl(this)"><span class="syl-num">05</span><span class="syl-title"><span
               class="fr">IA générative &amp; Azure OpenAI</span><span class="en">Generative AI &amp; Azure
-              OpenAI</span></span><span class="syl-tag"><span class="fr">Maîtrisé</span><span class="en">
+              OpenAI</span></span><span class="syl-tag"><span class="fr">✓ Maîtrisé</span><span class="en">✓
               Mastered</span></span><span class="syl-chevron">▶</span>
         </div>
         <div class="syl-body">
@@ -2987,8 +2952,8 @@
       </div>
 
     </div><!-- /wrap -->
-    <footer class="wrap"><span>AI-900 · Microsoft Azure · <span class="ft-acc"><span class="fr">certifié</span><span
-            class="en">certified</span></span></span>
+    <footer class="wrap"><span>// ai-900 · microsoft azure <span class="ft-acc"><span class="fr">✓ certifié</span><span
+            class="en">✓ certified</span></span></span>
   </div><!-- /page-ai900 -->
 
 
@@ -3000,21 +2965,21 @@
       fr: {
         done: 'Terminé', active: 'En cours', upcoming: 'À venir', next: 'Prochain',
         chapActive: n => 'En cours — Chapitre ' + n + ' actif',
-        dpEyebrow: s => 'Microsoft Fabric · ' + s,
+        dpEyebrow: s => '// microsoft · fabric · ' + s,
         dpState: { cert: 'certifiée', active: 'en cours', next: 'prochaine étape' },
-        dpFoot: { cert: 'certifiée', active: 'en cours', next: 'à venir' },
-        dpBadgeCert: 'Certifiée', dpBadgeNext: 'À venir — Démarrage prochainement',
-        cvCert: 'Certifié', cvSubActive: n => 'Microsoft Fabric · En cours — Chapitre ' + n + ' actif',
+        dpFoot: { cert: '✓ certifiée', active: 'en cours', next: 'à venir' },
+        dpBadgeCert: 'Certifiée ✓', dpBadgeNext: 'À venir — Démarrage prochainement',
+        cvCert: 'Certifié ✓', cvSubActive: n => 'Microsoft Fabric · En cours — Chapitre ' + n + ' actif',
         light: 'Clair', dark: 'Sombre', locale: 'fr-FR'
       },
       en: {
         done: 'Done', active: 'In progress', upcoming: 'Upcoming', next: 'Next',
         chapActive: n => 'In progress — Chapter ' + n + ' active',
-        dpEyebrow: s => 'Microsoft Fabric · ' + s,
+        dpEyebrow: s => '// microsoft · fabric · ' + s,
         dpState: { cert: 'certified', active: 'in progress', next: 'next step' },
-        dpFoot: { cert: 'certified', active: 'in progress', next: 'upcoming' },
-        dpBadgeCert: 'Certified', dpBadgeNext: 'Upcoming — Starting soon',
-        cvCert: 'Certified', cvSubActive: n => 'Microsoft Fabric · In progress — Chapter ' + n + ' active',
+        dpFoot: { cert: '✓ certified', active: 'in progress', next: 'upcoming' },
+        dpBadgeCert: 'Certified ✓', dpBadgeNext: 'Upcoming — Starting soon',
+        cvCert: 'Certified ✓', cvSubActive: n => 'Microsoft Fabric · In progress — Chapter ' + n + ' active',
         light: 'Light', dark: 'Dark', locale: 'en-GB'
       }
     };
@@ -3033,7 +2998,7 @@
 
     function updateFooterDate() {
       const el = document.getElementById('lastUpdate'); if (!el) return;
-      el.textContent = '';
+      el.textContent = '// nihel-sliti · ' + new Date().toLocaleDateString(t().locale, { day: '2-digit', month: 'short', year: 'numeric' });
     }
 
     // ── DP-600 ──
@@ -3063,7 +3028,7 @@
         ch.classList.remove('active', 'completed', 'locked', 'open');
         if (k <= done) {
           ch.classList.add('completed'); st.className = 'chap-status s-done'; st.textContent = t().done;
-          ch.querySelectorAll('.mod-item').forEach(m => { m.classList.add('done-mod'); m.querySelector('.mod-check').textContent = '' });
+          ch.querySelectorAll('.mod-item').forEach(m => { m.classList.add('done-mod'); m.querySelector('.mod-check').textContent = '✓' });
         } else if (k === active) {
           ch.classList.add('active', 'open'); st.className = 'chap-status s-active'; st.textContent = t().active;
         } else if (!active && k === done + 1) {
@@ -3094,7 +3059,7 @@
 
     function updateThemeBtn() {
       const l = document.documentElement.classList.contains('light');
-      document.getElementById('themeIcon').textContent = l ? '' : '☀️';
+      document.getElementById('themeIcon').textContent = l ? '🌙' : '☀️';
       document.getElementById('themeLbl').textContent = l ? t().dark : t().light;
     }
     function toggleTheme() {
